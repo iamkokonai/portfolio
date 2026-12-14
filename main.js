@@ -4,7 +4,7 @@ const T={
 ru:{name:'Мухамедали',nav1:'Что делаю',nav2:'Проекты',nav3:'Написать',
  h1:'Делаю сайты и ботов для бизнеса в Казахстане',
  lead:'Я fullstack-разработчик из Семея. Днём пишу системы для банков, а для малого бизнеса делаю то, что приносит заявки и экономит время.',
- cta:'Написать мне в Telegram',meta:'В чате рядом можно задать вопрос. Отвечу коротко, как в переписке.',
+ cta:'Рассказать о задаче',meta:'В чате можно задать вопрос. Отвечу коротко, как в переписке.',where:'Семей, Казахстан · беру заказы',doLead:'Выберите услугу, и появится живой пример. Всё нажимается.',fHello:'Салем! Как вас зовут и чем помочь?',
  online:'обычно отвечаю в течение дня',typing:'печатает…',
  doH:'Что я делаю',expH:'Где я этому научился',big:'2,5+',
  cap:'года в B-APPS, на системах, через которые банки ежедневно проводят документы и процессы',
@@ -32,12 +32,12 @@ ru:{name:'Мухамедали',nav1:'Что делаю',nav2:'Проекты',n
  qa:[['Что ты делаешь?','Сайты, ботов в Telegram и веб-приложения. Чаще всего ко мне приходят, когда заявки теряются в директе или учёт ведётся в Excel.'],
   ['Сколько стоит?','Зависит от задачи. Напишите пару слов, что нужно, и в тот же день я скажу цену и сроки.'],
   ['Как быстро?','Простой лендинг займёт несколько дней. Бот или личный кабинет дольше. Точнее скажу, когда пойму задачу.'],
-  ['Где посмотреть работы?','Листайте ниже. Самое большое из того, что я делаю, это система для банков, с ней я работаю каждый день.'],
+  ['Где посмотреть работы?','Листайте ниже, там живые примеры. Самое большое из того, что я делаю, это система для банков, с ней я работаю каждый день.'],
   ['Как с тобой связаться?','Лучше в Telegram, ссылка внизу страницы. WhatsApp тоже подойдёт.']]},
 kk:{name:'Мұхамедали',nav1:'Не істеймін',nav2:'Жобалар',nav3:'Жазу',
  h1:'Қазақстандағы бизнеске сайттар мен боттар жасаймын',
  lead:'Мен Семейдегі fullstack-әзірлеушімін. Күндіз банктерге жүйелер жазамын, ал шағын бизнеске өтінім әкелетін және уақытты үнемдейтін шешімдер жасаймын.',
- cta:'Telegram-да жазу',meta:'Қасындағы чатта сұрақ қоюға болады. Хат алмасқандай қысқа жауап беремін.',
+ cta:'Тапсырма туралы айту',meta:'Чатта сұрақ қоюға болады. Хат алмасқандай қысқа жауап беремін.',where:'Семей, Қазақстан · тапсырыс қабылдаймын',doLead:'Қызметті таңдаңыз, тірі мысал шығады. Бәрін басуға болады.',fHello:'Сәлем! Атыңыз кім және немен көмектесейін?',
  online:'әдетте бір күн ішінде жауап беремін',typing:'жазып жатыр…',
  doH:'Не істеймін',expH:'Мұны қайда үйрендім',big:'2,5+',
  cap:'жыл B-APPS-та, банктер күн сайын құжаттары мен процестерін жүргізетін жүйелерде',
@@ -70,7 +70,7 @@ kk:{name:'Мұхамедали',nav1:'Не істеймін',nav2:'Жобала�
 en:{name:'Mukhamedali',nav1:'What I do',nav2:'Projects',nav3:'Contact',
  h1:'I build websites and bots for businesses in Kazakhstan',
  lead:"I'm a fullstack developer from Semey. By day I build systems for banks. For small businesses I make things that bring in leads and save time.",
- cta:'Message me on Telegram',meta:"Ask me something in the chat. I'll keep it short, like a real conversation.",
+ cta:'Tell me about your task',meta:"Ask me something in the chat. I'll keep it short, like a real conversation.",where:'Semey, Kazakhstan · taking orders',doLead:'Pick a service to see a live example. Everything is clickable.',fHello:'Hi! What is your name and how can I help?',
  online:'usually replies within a day',typing:'typing…',
  doH:'What I do',expH:'Where I learned this',big:'2.5+',
  cap:'years at B-APPS, on systems banks use every day to run their documents and processes',
@@ -135,8 +135,88 @@ const projCard=(p,t)=>{
   const [title,desc,stack]=p[L];
   const pic=p.img?`<img src="${p.img}" alt="${title}" loading="lazy" width="1600" height="1000">`:pics[p.pic]||'';
   const links=[p.site&&`<a class="go" href="${p.site}" target="_blank" rel="noopener">${t.openSite}</a>`,p.code&&`<a class="go" href="${p.code}" target="_blank" rel="noopener">${t.openCode}</a>`].filter(Boolean).join('');
-  return `<article class="p${p.draft?' draft':''}"><div class="pic">${pic}</div><div>${p.draft?`<span class="tag">${t.draftMark}</span>`:''}<h3>${title}</h3><p>${desc}</p><div class="stack">${stack}</div>${links?`<div class="golinks">${links}</div>`:''}</div></article>`;
+  return `<article class="p${p.draft?' draft':''}"><div class="pic">${pic}</div><div>${p.draft?`<span class="tag">${t.draftMark}</span>`:''}<h3>${title}</h3><p>${desc}</p><div class="stack">${stack.split(', ').map(x=>`<span>${x}</span>`).join('')}</div>${links?`<div class="golinks">${links}</div>`:''}</div></article>`;
 };
+
+/* Живые примеры услуг. Данные выдуманы, это демонстрация. */
+const D={
+ru:{mark:'Пример, данные выдуманы.',
+ site:{url:'tort-semey.kz',h:'Торты на заказ в Семее',p:'Оставьте заявку, перезвоним за 10 минут.',name:'Айгерим',what:'Торт на 12 человек, на субботу',send:'Отправить заявку',tt:'Новая заявка с сайта',tx:'Айгерим: торт на 12 человек, на субботу',cap:'Лендинг кондитерской. Заявка сразу прилетает владельцу в Telegram.'},
+ bot:{url:'Telegram · @barber_semey_bot',hi:'Здравствуйте! На какое время записать вас на стрижку?',times:['10:00','12:30','15:00','18:30'],ok:'Записал вас на {t}. Напомню за час до визита.',again:'Записаться ещё раз',cap:'Бот барбершопа: запись без звонков и напоминания клиентам.'},
+ app:{url:'crm.example.kz/orders',h:'Заказы на сегодня',rows:[['#1041','Айгерим','Торт, 12 персон'],['#1042','Данияр','Капкейки, 24 шт'],['#1043','Алия','Торт, 8 персон'],['#1044','Ерлан','Чизкейк']],st:['Новый','В работе','Готов'],done:'Готово {n} из {m}',cap:'Мини-CRM вместо Excel. Нажмите на статус заказа, чтобы его сменить.'},
+ ai:{url:'Telegram · ассистент кондитерской',price:[['Бисквитный торт, за персону','1 500 ₸'],['Доставка по Семею','1 000 ₸'],['Надпись на торте','бесплатно']],qs:[['Сколько будет торт на 12 человек с доставкой?','По прайсу: 12 × 1 500 ₸ = 18 000 ₸ и доставка 1 000 ₸. Итого 19 000 ₸.'],['Можно надпись «С днём рождения»?','Да, надпись бесплатная. Укажите текст в заказе.']],cap:'Бот отвечает клиентам по вашему прайсу и правилам, а не выдумывает.'},
+ integ:{url:'Сайт ↔ 1С',a:'Сайт',as:'заказы',b:'1С',bs:'учёт',btn:'Синхронизировать',log:['Заказ #1041 → 1С','Остатки ← 1С','Заказ #1042 → 1С'],ok:'готово',idle:'Нажмите кнопку, и заказы с сайта уйдут в 1С.',cap:'Данные ходят между системами сами, руками ничего переносить не нужно.'}},
+kk:{mark:'Мысал, деректер ойдан алынған.',
+ site:{url:'tort-semey.kz',h:'Семейде тапсырыспен торттар',p:'Өтінім қалдырыңыз, 10 минутта хабарласамыз.',name:'Айгерім',what:'12 адамға торт, сенбіге',send:'Өтінім жіберу',tt:'Сайттан жаңа өтінім',tx:'Айгерім: 12 адамға торт, сенбіге',cap:'Кондитерлік лендингі. Өтінім иесінің Telegram-ына бірден келеді.'},
+ bot:{url:'Telegram · @barber_semey_bot',hi:'Сәлеметсіз бе! Шаш алуға қай уақытқа жазайын?',times:['10:00','12:30','15:00','18:30'],ok:'Сізді {t}-ге жаздым. Келуіңізге бір сағат қалғанда еске саламын.',again:'Қайта жазылу',cap:'Барбершоп боты: қоңыраусыз жазылу және клиенттерге еске салу.'},
+ app:{url:'crm.example.kz/orders',h:'Бүгінгі тапсырыстар',rows:[['#1041','Айгерім','Торт, 12 адам'],['#1042','Данияр','Капкейк, 24 дана'],['#1043','Әлия','Торт, 8 адам'],['#1044','Ерлан','Чизкейк']],st:['Жаңа','Жұмыста','Дайын'],done:'{m} тапсырыстың {n} дайын',cap:'Excel-дің орнына шағын CRM. Мәртебені ауыстыру үшін оны басыңыз.'},
+ ai:{url:'Telegram · кондитерлік ассистенті',price:[['Бисквит торт, бір адамға','1 500 ₸'],['Семей бойынша жеткізу','1 000 ₸'],['Торттағы жазу','тегін']],qs:[['12 адамға торт жеткізумен қанша болады?','Прайс бойынша: 12 × 1 500 ₸ = 18 000 ₸ және жеткізу 1 000 ₸. Барлығы 19 000 ₸.'],['«Туған күніңмен» деп жазуға бола ма?','Иә, жазу тегін. Мәтінін тапсырысқа жазыңыз.']],cap:'Бот клиенттерге ойдан емес, сіздің прайс пен ережелеріңіз бойынша жауап береді.'},
+ integ:{url:'Сайт ↔ 1С',a:'Сайт',as:'тапсырыстар',b:'1С',bs:'есеп',btn:'Синхрондау',log:['Тапсырыс #1041 → 1С','Қалдықтар ← 1С','Тапсырыс #1042 → 1С'],ok:'дайын',idle:'Батырманы басыңыз, сайттағы тапсырыстар 1С-ке кетеді.',cap:'Деректер жүйелер арасында өздігінен жүреді, қолмен көшірудің қажеті жоқ.'}},
+en:{mark:'Example, the data is made up.',
+ site:{url:'tort-semey.kz',h:'Custom cakes in Semey',p:"Leave a request and we'll call back in 10 minutes.",name:'Aigerim',what:'Cake for 12 people, for Saturday',send:'Send request',tt:'New request from the website',tx:'Aigerim: cake for 12 people, for Saturday',cap:'A bakery landing page. Requests land in the owner’s Telegram right away.'},
+ bot:{url:'Telegram · @barber_semey_bot',hi:'Hello! What time should I book your haircut for?',times:['10:00','12:30','15:00','18:30'],ok:"You're booked for {t}. I'll remind you an hour before.",again:'Book again',cap:'A barbershop bot: booking without phone calls, plus reminders.'},
+ app:{url:'crm.example.kz/orders',h:"Today's orders",rows:[['#1041','Aigerim','Cake, 12 people'],['#1042','Daniyar','Cupcakes, 24 pcs'],['#1043','Aliya','Cake, 8 people'],['#1044','Yerlan','Cheesecake']],st:['New','In progress','Done'],done:'{n} of {m} done',cap:'A small CRM instead of Excel. Click an order status to change it.'},
+ ai:{url:'Telegram · bakery assistant',price:[['Sponge cake, per person','1,500 ₸'],['Delivery in Semey','1,000 ₸'],['Writing on the cake','free']],qs:[['How much is a cake for 12 with delivery?','By the price list: 12 × 1,500 ₸ = 18,000 ₸ plus 1,000 ₸ delivery. 19,000 ₸ in total.'],['Can you write “Happy birthday” on it?','Yes, writing is free. Add the text to your order.']],cap:'The bot answers clients from your price list and rules instead of making things up.'},
+ integ:{url:'Website ↔ 1C',a:'Website',as:'orders',b:'1C',bs:'accounting',btn:'Sync now',log:['Order #1041 → 1C','Stock ← 1C','Order #1042 → 1C'],ok:'done',idle:'Press the button and website orders go to 1C.',cap:'Data moves between systems on its own, nobody copies it by hand.'}}
+};
+const SV=['site','bot','app','ai','integ'];
+const ICO={
+ site:'<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg>',
+ bot:'<svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9 12h.01M12 12h.01M15 12h.01"/></svg>',
+ app:'<svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>',
+ ai:'<svg viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></svg>',
+ integ:'<svg viewBox="0 0 24 24"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg>'
+};
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let cur='site',appSt=[2,1,0,0];
+const bar=u=>`<div class="bar"><i></i><i></i><i></i><u>${esc(u)}</u></div>`;
+const tgMsg=(t,c)=>`<div class="m ${c}">${esc(t)}</div>`;
+function demo(){
+  const d=D[L],k=cur,x=d[k];let h='';
+  if(k==='site')h=`<div class="dbody"><h4>${esc(x.h)}</h4><p>${esc(x.p)}</p><input class="inp" id="dName" value="${esc(x.name)}" aria-label="name"><input class="inp" id="dWhat" value="${esc(x.what)}" aria-label="order"><button class="dbtn" id="dSend">${esc(x.send)}</button></div>`;
+  if(k==='bot')h=`<div class="dbody"><div class="tg" id="dChat">${tgMsg(x.hi,'a')}<div class="row2" id="dTimes">${x.times.map(t=>`<button class="dbtn alt" data-t="${t}">${t}</button>`).join('')}</div></div></div>`;
+  if(k==='app'){const n=appSt.filter(v=>v===2).length;h=`<div class="dbody"><h4>${esc(x.h)}</h4><div class="meter"><b style="width:${n/appSt.length*100}%"></b></div><p>${esc(x.done.replace('{n}',n).replace('{m}',appSt.length))}</p><div class="tbl">${x.rows.map((r,i)=>`<div class="tr"><small>${r[0]}</small><span>${esc(r[1])} · ${esc(r[2])}</span><button class="pill s${appSt[i]}" data-r="${i}">${esc(x.st[appSt[i]])}</button></div>`).join('')}</div></div>`}
+  if(k==='ai')h=`<div class="dbody"><div class="price">${x.price.map(p=>`<div><span>${esc(p[0])}</span><b>${esc(p[1])}</b></div>`).join('')}</div><div class="tg" id="dChat"></div><div class="row2">${x.qs.map((q,i)=>`<button class="dbtn alt" data-q="${i}">${esc(q[0])}</button>`).join('')}</div></div>`;
+  if(k==='integ')h=`<div class="dbody"><div class="nodes"><div class="node">${esc(x.a)}<small>${esc(x.as)}</small></div><div class="pipe" id="dPipe"><b></b><b></b><b></b></div><div class="node">${esc(x.b)}<small>${esc(x.bs)}</small></div></div><button class="dbtn" id="dSync">${esc(x.btn)}</button><div class="log" id="dLog"><div>${esc(x.idle)}</div></div></div>`;
+  $('win').innerHTML=bar(x.url)+h;
+  $('dcap').innerHTML=`<b>${esc(x.cap)}</b> ${esc(d.mark)}`;
+  for(const b of $('tabs').children)b.setAttribute('aria-selected',b.dataset.k===cur);
+}
+let dt=0;
+$('win').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;const x=D[L][cur];clearTimeout(dt);
+  if(b.id==='dSend'){$('win').querySelector('.toast')?.remove();$('win').insertAdjacentHTML('beforeend',`<div class="toast"><i>✈</i><div><small>Telegram · ${esc(x.tt)}</small>${esc($('dName').value)}: ${esc($('dWhat').value)}</div></div>`);}
+  if(b.dataset.t){const c=$('dChat');$('dTimes').remove();c.insertAdjacentHTML('beforeend',tgMsg(b.dataset.t,'q'));dt=setTimeout(()=>{c.insertAdjacentHTML('beforeend',tgMsg(x.ok.replace('{t}',b.dataset.t),'a')+`<div class="row2"><button class="dbtn alt" id="dAgain">${esc(x.again)}</button></div>`)},calm?0:600)}
+  if(b.id==='dAgain')demo();
+  if(b.dataset.r){appSt[+b.dataset.r]=(appSt[+b.dataset.r]+1)%3;demo();$('win').querySelector(`[data-r="${b.dataset.r}"]`).focus()}
+  if(b.dataset.q){const [q,a]=x.qs[+b.dataset.q],c=$('dChat');c.innerHTML=tgMsg(q,'q')+tgMsg(T[L].typing,'a t');dt=setTimeout(()=>{c.innerHTML=tgMsg(q,'q')+tgMsg(a,'a')},calm?0:800)}
+  if(b.id==='dSync'){const p=$('dPipe'),lg=$('dLog');p.classList.add('go');b.disabled=true;lg.innerHTML='';let i=0;
+    const step=()=>{if(i<x.log.length){lg.insertAdjacentHTML('beforeend',`<div>${esc(x.log[i])} · <b>${esc(x.ok)}</b></div>`);i++;dt=setTimeout(step,calm?0:700)}else{p.classList.remove('go');b.disabled=false}};dt=setTimeout(step,calm?0:500)}
+});
+function tabs(t){
+  $('tabs').innerHTML=SV.map((k,i)=>`<button type="button" role="tab" id="tab-${k}" data-k="${k}" aria-selected="${k===cur}"><i>${ICO[k]}</i><b>${esc(t.do[i][0])}</b><span>${esc(t.do[i][2])}</span></button>`).join('');
+}
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.k;clearTimeout(dt);demo();if(innerWidth<900)$('win').scrollIntoView({block:'nearest',behavior:calm?'auto':'smooth'})});
+
+/* Сцена в первом экране: Иртыш и мост, рисуется кодом */
+{
+  const ns='http://www.w3.org/2000/svg',el=(t,a)=>{const n=document.createElementNS(ns,t);for(const k in a)n.setAttribute(k,a[k]);return n};
+  let seed=7;const rnd=()=>(seed=(seed*9301+49297)%233280)/233280;
+  const st=$('stars');for(let i=0;i<70;i++)st.appendChild(el('circle',{cx:rnd()*1440,cy:260+rnd()*300,r:rnd()*1.6+.4,opacity:.4+rnd()*.6}));
+  const city=$('city');let x=40;
+  while(x<420){const w=18+rnd()*34,h=20+rnd()*60;city.appendChild(el('rect',{x,y:640-h,width:w,height:h+16}));
+    for(let wy=640-h+8;wy<630;wy+=12)for(let wx=x+5;wx<x+w-6;wx+=10)if(rnd()<.35)city.appendChild(el('rect',{x:wx,y:wy,width:4,height:5,fill:'var(--sun)',opacity:.85}));x+=w+4}
+  const br=$('bridge'),deck=662,pl=[470,970],top=355;
+  const cy=(x0,y0,cx,cyy,x1,y1,t)=>[(1-t)**2*x0+2*(1-t)*t*cx+t*t*x1,(1-t)**2*y0+2*(1-t)*t*cyy+t*t*y1];
+  const spans=[[0,520,235,640,pl[0],top],[pl[0],top,720,655,pl[1],top],[pl[1],top,1205,640,1440,520]];
+  for(const s of spans){br.appendChild(el('path',{d:`M${s[0]} ${s[1]} Q${s[2]} ${s[3]} ${s[4]} ${s[5]}`,'stroke-width':4}));
+    for(let t=.04;t<1;t+=.045){const [hx,hy]=cy(...s,t);if(hy<deck-4)br.appendChild(el('line',{x1:hx,y1:hy,x2:hx,y2:deck,'stroke-width':1.4,opacity:.8}))}}
+  br.appendChild(el('path',{d:`M0 ${deck} H1440`,'stroke-width':9}));
+  for(const p of pl){br.appendChild(el('path',{d:`M${p-16} ${deck+40} L${p-9} ${top-14} M${p+16} ${deck+40} L${p+9} ${top-14} M${p-12} ${top+40} H${p+12} M${p-14} ${top+150} H${p+14}`,'stroke-width':9}));
+    br.appendChild(el('path',{d:`M${p-26} ${deck+60} H${p+26}`,'stroke-width':14}))}
+  const rf=$('refl');for(let i=0;i<14;i++){const w=160-i*9+rnd()*30;rf.appendChild(el('rect',{class:'shim',x:1080-w/2+(rnd()-.5)*30,y:676+i*11,width:w,height:4,rx:2,fill:'var(--glow)',opacity:.55-i*.03}))}
+  const rd=$('reeds');for(let i=0;i<26;i++){const rx=20+i*22+rnd()*10,h=40+rnd()*50,bend=(rnd()-.3)*20;rd.appendChild(el('path',{d:`M${rx} ${805+rnd()*20} q${bend/2} ${-h/2} ${bend} ${-h}`,fill:'none'}))}
+}
 
 const msgs=$('msgs'),chips=$('chips');
 const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -149,12 +229,12 @@ function render(lang){
   document.title=t.title;
   for(const el of document.querySelectorAll('[data-i]'))if(t[el.dataset.i]!=null)el.textContent=t[el.dataset.i];
   for(const b of document.querySelectorAll('#lang button'))b.setAttribute('aria-pressed',b.dataset.l===L);
-  $('doList').innerHTML=t.do.map(d=>`<div class="row"><h3>${d[0]}</h3><p>${d[1]}</p><span>${d[2]}</span></div>`).join('');
+  tabs(t);demo();
   $('expList').innerHTML=t.exp.map(e=>`<li><b>${e[0]}</b><span>${e[1]}</span></li>`).join('');
   const pr=projects();
   $('projH').textContent=pr.length>1?t.projH:t.projH1;
   $('projList').innerHTML=pr.map(p=>projCard(p,t)).join('');
-  $('steps').innerHTML=t.steps.map(s=>`<li><b>${s[0]}</b><span>${s[1]}</span></li>`).join('');
+  $('steps').innerHTML=t.steps.map((s,i)=>`<li data-n="${i+1}"><b>${s[0]}</b><span>${s[1]}</span></li>`).join('');
   clearTimeout(timer);busy=false;msgs.textContent='';
   add(t.start[0],'a');add(t.start[1],'q');add(t.start[2],'a');
   chips.innerHTML=t.qa.map((x,i)=>`<button type="button" id="q${i}" data-i2="${i}">${x[0]}</button>`).join('');

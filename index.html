@@ -27,70 +27,40 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&amp;display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;--river:light-dark(#0f4c5c,#0b3540);--paper:light-dark(#fbfaf7,#0c1a1f);--ink:light-dark(#17222a,#e9f0f1);--mute:light-dark(#4a5a63,#9db2b8);--sun:#ffcc33;--water:light-dark(#d9ecef,#14303a);--rule:light-dark(#d6dcdc,#24404a)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:24px}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "Golos Text",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Golos Text",system-ui,sans-serif;font-weight:600;line-height:1.08;letter-spacing:-.025em;margin:0}
-h2{font-size:clamp(30px,4.4vw,50px)}
-a{color:inherit}
-.band{padding-block:clamp(56px,8vw,112px);padding-inline:max(5vw,16px)}
-.wrap{max-width:1180px;margin-inline:auto}
-.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 26px;border-radius:14px;font-weight:600;text-decoration:none;background:var(--sun);color:#17222a;border:0;font-size:17px}
-.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<style>
-.hero{background:var(--river);color:#f3f7f6}
-.top{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:20px max(5vw,16px);max-width:1180px;margin:auto;box-sizing:content-box}
-.top b{font-weight:600;font-size:19px;letter-spacing:-.01em;margin-right:auto}
-.top nav{display:flex;gap:22px;font-size:16px}
-.top nav a{text-decoration:none;opacity:.85}.top nav a:hover{opacity:1;text-decoration:underline}
-@media(max-width:760px){.top nav{display:none}}
-.lang{display:flex;background:rgba(255,255,255,.12);border-radius:12px;padding:3px}
-.lang button{font:500 15px "Golos Text",system-ui,sans-serif;color:#f3f7f6;background:none;border:0;border-radius:9px;min-height:38px;min-width:48px;cursor:pointer}
-.lang button[aria-pressed=true]{background:var(--sun);color:#17222a}
-.hgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,5vw,72px);align-items:center;padding-top:clamp(24px,5vw,64px)}
-@media(max-width:860px){.hgrid{grid-template-columns:minmax(0,1fr)}}
-.hero h1{font-size:clamp(38px,6vw,72px)}
-.hero p{font-size:clamp(18px,1.7vw,21px);max-width:34ch;margin:22px 0 30px;color:#cfe3e6}
-.hero .meta{margin-top:28px;font-size:15px;color:#a9cdd3;max-width:40ch}
-</style>
-<section class="hero">
-  <div class="top"><b data-i="name">Мухамедали</b><nav><a href="#do" data-i="nav1">Что делаю</a><a href="#projects" data-i="nav2">Проекты</a><a href="#contact" data-i="nav3">Написать</a></nav><div class="lang" id="lang" role="group" aria-label="Язык / Тіл / Language"><button type="button" id="l-kk" data-l="kk">Қаз</button><button type="button" id="l-ru" data-l="ru" aria-pressed="true">Рус</button><button type="button" id="l-en" data-l="en">Eng</button></div></div>
-  <div class="band" style="padding-top:0"><div class="wrap hgrid">
-    <div>
-      <h1 data-i="h1">Делаю сайты и ботов для бизнеса в Казахстане</h1>
-      <p data-i="lead">Я fullstack-разработчик из Семея. Днём пишу системы для банков, а для малого бизнеса делаю то, что приносит заявки и экономит время.</p>
-      <a class="btn" href="#contact" data-i="cta">Написать мне в Telegram</a>
-      <p class="meta" data-i="meta">В чате рядом можно задать вопрос. Отвечу коротко, как в переписке.</p>
-    </div>
+<header class="hero">
+  <svg class="scene" id="scene" viewBox="0 250 1440 650" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="wat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--wat1)"/><stop offset="1" stop-color="var(--wat2)"/></linearGradient>
+      <radialGradient id="glow"><stop offset="0" stop-color="var(--glow)" stop-opacity=".55"/><stop offset="1" stop-color="var(--glow)" stop-opacity="0"/></radialGradient>
+    </defs>
+    <g class="stars" id="stars" fill="#e9f0f1"></g>
+    <circle cx="1080" cy="560" r="260" fill="url(#glow)"/>
+    <circle class="sun" cx="1080" cy="600" r="84" fill="#ffcc33"/>
+    <g class="moon"><circle cx="1110" cy="380" r="36" fill="#f3f7f6"/><circle cx="1124" cy="370" r="32" fill="var(--sky1)"/></g>
+    <path d="M0 610 C160 560 300 590 420 575 S640 540 780 570 1060 590 1200 560 1380 575 1440 565 V660 H0z" fill="var(--hill1)"/>
+    <path d="M0 640 C200 615 380 630 560 622 S900 610 1100 628 1340 618 1440 625 V660 H0z" fill="var(--hill2)"/>
+    <g id="city" fill="var(--land)"></g>
+    <rect y="655" width="1440" height="245" fill="url(#wat)"/>
+    <g id="refl"></g>
+    <g id="bridge" stroke="var(--land)" fill="none" stroke-linecap="round"></g>
+    <path d="M0 900 V790 C120 770 220 800 330 790 S520 760 600 800 L640 900z" fill="var(--land)"/>
+    <g stroke="var(--land)" stroke-width="3" stroke-linecap="round" id="reeds"></g>
+  </svg>
 
-<style>
-.phone{justify-self:center;width:min(100%,340px);background:#0a1f26;border-radius:42px;padding:12px;box-shadow:0 30px 60px -20px rgba(0,0,0,.55)}
-.screen{background:var(--water);border-radius:32px;overflow:hidden;display:flex;flex-direction:column;height:520px;color:var(--ink)}
-.chead{display:flex;gap:12px;align-items:center;padding:16px 18px;background:var(--paper);border-bottom:1px solid var(--rule)}
-.ava{width:40px;height:40px;border-radius:50%;background:var(--sun);display:grid;place-items:center;font:600 19px "Golos Text",system-ui,sans-serif;color:#17222a;flex:none}
-.chead b{display:block;font-size:16px}.chead small{display:block;color:#1f8a5a;font-size:13px;line-height:1.3}
-.msgs{flex:1;overflow-y:auto;padding:16px 14px;display:flex;flex-direction:column;gap:8px}
-.m{max-width:84%;padding:10px 14px;border-radius:18px;font-size:15px;line-height:1.45}
-.m.a{background:var(--paper);border-bottom-left-radius:6px;align-self:flex-start}
-.m.q{background:#1a6e82;color:#fff;border-bottom-right-radius:6px;align-self:flex-end}
-.m.t{color:var(--mute);font-style:italic}
-.msgs{scrollbar-width:none}
-.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:12px 14px 16px;background:var(--paper);border-top:1px solid var(--rule)}
-.chips button{flex:none;white-space:nowrap;font:500 14px "Golos Text",system-ui,sans-serif;min-height:40px;padding:0 14px;border-radius:20px;border:1.5px solid var(--river);background:transparent;color:var(--ink);cursor:pointer}
-:root[data-theme=dark] .chips button{border-color:#5fa8b6}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .chips button{border-color:#5fa8b6}}
-.chips button:disabled{opacity:.35;cursor:default}
-@media(max-width:520px){.screen{height:460px}.phone{border-radius:36px}.screen{border-radius:26px}}
-.chips button:not(:disabled):hover{background:var(--sun);border-color:var(--sun);color:#17222a}
-</style>
+  <div class="top"><a class="logo" href="#"><i>М</i><span data-i="name">Мухамедали</span></a><nav><a href="#do" data-i="nav1">Что делаю</a><a href="#projects" data-i="nav2">Проекты</a><a href="#contact" data-i="nav3">Написать</a></nav><div class="lang" id="lang" role="group" aria-label="Язык / Тіл / Language"><button type="button" id="l-kk" data-l="kk">Қаз</button><button type="button" id="l-ru" data-l="ru" aria-pressed="true">Рус</button><button type="button" id="l-en" data-l="en">Eng</button></div></div>
+
+  <div class="hgrid">
+    <div>
+      <div class="where"><b></b><span data-i="where">Семей, Казахстан · беру заказы</span></div>
+      <h1 data-i="h1">Делаю сайты и ботов для бизнеса в Казахстане</h1>
+      <p class="sub" data-i="lead">Я fullstack-разработчик из Семея. Днём пишу системы для банков, а для малого бизнеса делаю то, что приносит заявки и экономит время.</p>
+      <a class="btn" href="#contact" data-i="cta">Рассказать о задаче</a>
+      <p class="meta" data-i="meta">В чате можно задать вопрос. Отвечу коротко, как в переписке.</p>
+    </div>
     <div class="phone" aria-label="Chat">
       <div class="screen">
         <div class="chead"><span class="ava">М</span><div><b data-i="name">Мухамедали</b><small data-i="online">обычно отвечаю в течение дня</small></div></div>
@@ -98,36 +68,21 @@ a{color:inherit}
         <div class="chips" id="chips"></div>
       </div>
     </div>
-  </div></div>
-</section>
+  </div>
+</header>
 
-<style>
-.do .list{margin-top:44px;border-top:2px solid var(--ink)}
-.row{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr) minmax(0,.7fr);gap:24px;padding:26px 0;border-bottom:1px solid var(--rule);align-items:baseline}
-.row h3{font-size:clamp(21px,2.2vw,26px)}
-.row p{margin:0;color:var(--mute)}
-.row span{font-size:15px;color:var(--mute);text-align:right}
-@media(max-width:760px){.row{grid-template-columns:minmax(0,1fr);gap:8px}.row span{text-align:left}}
-</style>
-<section class="do band" id="do"><div class="wrap">
+<section class="band" id="do"><div class="wrap">
   <h2 data-i="doH">Что я делаю</h2>
-  <div class="list" id="doList"></div>
+  <p class="lead" data-i="doLead">Нажмите на услугу справа появится живой пример. Всё кликается.</p>
+  <div class="svc">
+    <div class="tabs" id="tabs" role="tablist"></div>
+    <div class="demo">
+      <div class="win" id="win" role="tabpanel"></div>
+      <p class="dcap" id="dcap"></p>
+    </div>
+  </div>
 </div></section>
 
-<style>
-.exp{background:var(--water)}
-.exp .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(32px,6vw,88px)}
-@media(max-width:860px){.exp .g{grid-template-columns:minmax(0,1fr)}}
-.exp .big{font-weight:600;letter-spacing:-.04em;font-size:clamp(64px,10vw,128px);line-height:.95;color:var(--river);margin-top:28px}
-:root[data-theme=dark] .exp .big{color:var(--sun)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .exp .big{color:var(--sun)}}
-.exp .cap{margin:8px 0 0;color:var(--mute);max-width:30ch}
-.exp .intro{margin:0 0 28px;font-size:19px;max-width:52ch}
-.exp ul{margin:0;padding:0;list-style:none}
-.exp li{padding:18px 0;border-top:1px solid var(--rule)}
-.exp li b{display:block;font-size:18px}
-.exp li span{color:var(--mute)}
-</style>
 <section class="exp band" id="exp"><div class="wrap g">
   <div>
     <h2 data-i="expH">Где я этому научился</h2>
@@ -140,82 +95,20 @@ a{color:inherit}
   </div>
 </div></section>
 
-<style>
-.projects .p{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:center;padding:40px 0;border-bottom:1px solid var(--rule)}
-.projects .p:first-of-type{padding-top:44px}
-@media(max-width:760px){.projects .p{grid-template-columns:minmax(0,1fr)}}
-.pic{border-radius:22px;overflow:hidden;aspect-ratio:16/10;background:var(--water)}
-.pic svg,.pic img{width:100%;height:100%;display:block;object-fit:cover}
-.projects h3{font-size:clamp(24px,2.6vw,32px)}
-.projects p{margin:12px 0 14px;color:var(--mute);max-width:52ch}
-.stack{font-size:15px;color:var(--mute)}
-.golinks{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:14px}
-.projects a.go{display:inline-block;font-weight:600;text-decoration-color:var(--sun);text-decoration-thickness:3px;text-underline-offset:5px}
-.projects .tag{display:inline-block;margin-bottom:10px;padding:2px 10px;border-radius:8px;background:var(--sun);color:#17222a;font-size:13px;font-weight:600}
-.projects .p.draft{opacity:.75}
-</style>
-<section class="projects band" id="projects" style="padding-top:clamp(56px,8vw,112px)"><div class="wrap">
+<section class="projects band" id="projects"><div class="wrap">
   <h2 id="projH">Пет-проект</h2>
   <div id="projList"></div>
 </div></section>
 
-<style>
-.how{background:var(--river);color:#f3f7f6}
-.how ol{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;counter-reset:s}
-@media(max-width:900px){.how ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:520px){.how ol{grid-template-columns:minmax(0,1fr)}}
-.how li{counter-increment:s;border-top:2px solid #f3f7f6;padding-top:18px}
-.how li::before{content:counter(s);font:600 44px "Golos Text",system-ui,sans-serif;color:var(--sun);display:block;line-height:1;margin-bottom:14px}
-.how li b{display:block;font-size:19px;margin-bottom:6px}
-.how li span{color:#cfe3e6}
-</style>
 <section class="how band"><div class="wrap">
   <h2 data-i="howH">Как будем работать</h2>
-  <ol id="steps"></ol>
+  <ol class="route" id="steps"></ol>
 </div></section>
 
-<style>
-.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:start}
-@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
-.contact h2{font-size:clamp(36px,5.6vw,66px)}
-.contact p{color:var(--mute);max-width:44ch;margin:20px 0 0}
-.links{display:grid;gap:10px}
-.links a{display:flex;justify-content:space-between;align-items:center;min-height:58px;padding:0 22px;border-radius:14px;border:2px solid var(--ink);text-decoration:none;font-weight:600;font-size:18px}
-.links a span{font-weight:500;font-size:15px;color:var(--mute)}
-.links a.main{background:var(--sun);border-color:var(--sun);color:#17222a}.links a.main span{color:#17222a}
-.links a:hover{border-color:var(--sun)}
-.note{font-size:13px;color:var(--mute);margin-top:6px}
-.form{display:grid;gap:12px;margin-top:28px;max-width:520px}
-.form label{display:grid;gap:4px;font-size:15px;font-weight:500}
-.form input,.form textarea{font:16px/1.4 "Golos Text",system-ui,sans-serif;color:var(--ink);background:var(--paper);border:2px solid var(--rule);border-radius:12px;padding:12px 14px;width:100%}
-.form textarea{min-height:120px;resize:vertical}
-.form input:focus,.form textarea:focus{outline:none;border-color:var(--river)}
-:root[data-theme=dark] .form input:focus,:root[data-theme=dark] .form textarea:focus{border-color:var(--sun)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .form input:focus,:root:not([data-theme=light]) .form textarea:focus{border-color:var(--sun)}}
-.form .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-.form .btn{justify-self:start;cursor:pointer;font-family:inherit}
-.form .btn[disabled]{opacity:.6;cursor:progress}
-.form .status{margin:0;font-size:15px;min-height:1.6em}
-.form .status.ok{color:#1f8a5a}.form .status.err{color:#c0392b}
-@media(max-width:520px){.form .btn{justify-self:stretch;justify-content:center}}
-footer{padding:28px max(5vw,16px);border-top:1px solid var(--rule);color:var(--mute);font-size:14px;text-align:center}
-</style>
 <section class="contact band" id="contact"><div class="wrap">
   <div>
     <h2 data-i="cH">Расскажите, что нужно сделать</h2>
-    <p data-i="cP">Пара предложений о задаче уже хватит. Я отвечу в течение дня, задам вопросы и назову цену со сроками.</p>
-    <!-- Куда отправлять заявки: адрес в data-endpoint (Cloudflare Worker из папки worker/ или Formspree).
-         Пока адрес пустой, форма открывает Telegram и копирует текст заявки. -->
-    <form class="form" id="leadForm" data-endpoint="" novalidate>
-      <label><span data-i="fName">Как вас зовут</span><input name="name" autocomplete="name" required maxlength="80"></label>
-      <label><span data-i="fContact">Телефон или Telegram для ответа</span><input name="contact" autocomplete="tel" required maxlength="80" placeholder="+7 7__ ___ __ __ / @username"></label>
-      <label><span data-i="fMsg">Что нужно сделать</span><textarea name="message" required maxlength="2000"></textarea></label>
-      <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
-      <button class="btn" type="submit" data-i="fSend">Отправить заявку</button>
-      <p class="status" id="formStatus" role="status" aria-live="polite"></p>
-    </form>
-  </div>
-  <div>
+    <p class="lead" data-i="cP">Пара предложений о задаче уже хватит. Я отвечу в течение дня, задам вопросы и назову цену со сроками.</p>
     <div class="links">
       <a class="main" href="https://t.me/username">Telegram <span>@username</span></a>
       <a href="https://wa.me/77000000000">WhatsApp <span>+7 700 000 00 00</span></a>
@@ -223,6 +116,20 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--rule);color:var(--m
       <a href="https://github.com/iamkokonai">GitHub <span>iamkokonai</span></a>
     </div>
     <p class="note" data-i="note">Telegram, WhatsApp и Threads пока заглушки.</p>
+  </div>
+  <div class="chat">
+    <div class="chead"><span class="ava">М</span><div><b data-i="name">Мухамедали</b><small data-i="online">обычно отвечаю в течение дня</small></div></div>
+    <!-- Куда отправлять заявки: адрес в data-endpoint (Cloudflare Worker из папки worker/ или Formspree).
+         Пока адрес пустой, форма открывает Telegram и копирует текст заявки. -->
+    <form class="form" id="leadForm" data-endpoint="" novalidate>
+      <div class="m a" data-i="fHello">Салем! Как вас зовут и чем помочь?</div>
+      <label><span data-i="fName">Как вас зовут</span><input id="fName" name="name" autocomplete="name" required maxlength="80"></label>
+      <label><span data-i="fContact">Телефон или Telegram для ответа</span><input id="fContact" name="contact" autocomplete="tel" required maxlength="80" placeholder="+7 7__ ___ __ __ / @username"></label>
+      <label><span data-i="fMsg">Что нужно сделать</span><textarea id="fMsg" name="message" required maxlength="2000"></textarea></label>
+      <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+      <button class="btn" type="submit" data-i="fSend">Отправить заявку</button>
+      <p class="status" id="formStatus" role="status" aria-live="polite"></p>
+    </form>
   </div>
 </div></section>
 <footer data-i="foot">Мухамедали Кайрашов, Семей, 2026</footer>
