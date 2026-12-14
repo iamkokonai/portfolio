@@ -2,7 +2,7 @@
 // Секреты задаются в настройках Worker (Settings → Variables), в коде их нет:
 //   BOT_TOKEN      токен бота от @BotFather
 //   CHAT_ID        ваш chat id (узнать: написать боту и открыть https://api.telegram.org/bot<TOKEN>/getUpdates)
-//   ALLOWED_ORIGIN адрес сайта, например https://iamkokonai.github.io
+//   ALLOWED_ORIGIN адрес сайта, например https://kokonaihub.com
 export default {
   async fetch(req, env) {
     const cors = {
