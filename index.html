@@ -6,7 +6,7 @@
 <title>Мухамедали — разработчик сайтов и Telegram-ботов в Семее</title>
 <meta name="description" content="Fullstack-разработчик из Семея. Делаю сайты, лендинги, Telegram-боты и веб-приложения для бизнеса в Казахстане. Отвечаю в течение дня.">
 <link rel="canonical" href="https://iamkokonai.github.io/portfolio/">
-<meta name="theme-color" content="#0f4c5c">
+<meta name="theme-color" content="#07121a">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
@@ -27,112 +27,108 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&amp;family=Unbounded:wght@300;400;500&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
 
-<div class="pin" id="pin">
-<header class="hero" id="hero">
-  <svg class="scene" id="scene" viewBox="0 250 1440 650" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-    <defs>
-      <linearGradient id="wat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--wat1)"/><stop offset="1" stop-color="var(--wat2)"/></linearGradient>
-      <radialGradient id="glow"><stop offset="0" stop-color="var(--glow)" stop-opacity=".55"/><stop offset="1" stop-color="var(--glow)" stop-opacity="0"/></radialGradient>
-    </defs>
-    <g id="stars" fill="#e9f0f1"></g>
-    <circle id="glowC" cx="1080" cy="560" r="260" fill="url(#glow)"/>
-    <circle id="sun" cx="1080" cy="560" r="84" fill="#ffcc33"/>
-    <g id="moon"><circle cx="1110" cy="380" r="36" fill="#f3f7f6"/><circle cx="1124" cy="370" r="32" fill="var(--sky1)"/></g>
-    <path d="M0 610 C160 560 300 590 420 575 S640 540 780 570 1060 590 1200 560 1380 575 1440 565 V660 H0z" fill="var(--hill1)"/>
-    <path d="M0 640 C200 615 380 630 560 622 S900 610 1100 628 1340 618 1440 625 V660 H0z" fill="var(--hill2)"/>
-    <g id="city" fill="var(--land)"></g><g id="lights" fill="#ffcc33"></g>
-    <rect y="655" width="1440" height="245" fill="url(#wat)"/>
-    <g id="refl"></g>
-    <g id="bridge" stroke="var(--land)" fill="none" stroke-linecap="round"></g>
-    <path d="M0 900 V790 C120 770 220 800 330 790 S520 760 600 800 L640 900z" fill="var(--land)"/>
-    <g stroke="var(--land)" stroke-width="3" stroke-linecap="round" id="reeds"></g>
-  </svg>
-  <div class="top"><a class="logo" href="#" data-i="name">Мухамедали</a><nav><a href="#do" data-i="nav1">Что делаю</a><a href="#projects" data-i="nav2">Проекты</a><a href="#contact" data-i="nav3">Написать</a></nav><div class="lang" id="lang" role="group" aria-label="Язык / Тіл / Language"><button type="button" id="l-kk" data-l="kk">Қаз</button><button type="button" id="l-ru" data-l="ru" aria-pressed="true">Рус</button><button type="button" id="l-en" data-l="en">Eng</button></div></div>
-  <div class="hgrid">
-    <h1 data-i="h1">Делаю сайты и ботов для бизнеса в Казахстане</h1>
-    <p class="sub" data-i="lead">Я fullstack-разработчик из Семея. Днём пишу системы для банков, а для малого бизнеса делаю то, что приносит заявки и экономит время.</p>
+<header class="top" id="top">
+  <a class="logo" href="#"><span data-i="name">Мухамедали</span><small data-i="role">сайты и боты</small></a>
+  <nav class="nav">
+    <a href="#services" data-i="nav1">Услуги</a>
+    <a href="#cases" data-i="nav2">Работы</a>
+    <a href="#prices" data-i="nav3">Цены</a>
+    <a href="#faq" data-i="nav4">Вопросы</a>
+  </nav>
+  <div class="lang" id="lang" role="group" aria-label="Язык / Тіл / Language">
+    <button type="button" data-l="kk">Қаз</button><button type="button" data-l="ru">Рус</button><button type="button" data-l="en">Eng</button>
   </div>
-  <p class="night" id="night" aria-hidden="true"></p>
-  <span class="hint" aria-hidden="true"></span>
+  <a class="btn sm wa" data-wa href="https://wa.me/77077922930" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i="waShort">WhatsApp</span></a>
 </header>
-</div>
 
-<section class="mf" id="mf"><div class="mfin"><p id="mfText">Сайт, который просто висит в интернете, ничего не даёт.</p></div></section>
-
-<section class="band do" id="do"><div class="wrap">
-  <h2 data-rv data-i="doH">Что я делаю</h2>
-  <p class="lead" data-i="doLead">Выберите услугу, и появится живой пример.</p>
-  <div class="svc" id="tabs" data-rv></div>
-</div></section>
-
-<section class="exp band" id="exp"><div class="wrap g">
-  <div>
-    <div class="big" data-i="big" data-rv>2,5+</div>
-    <p class="cap" data-i="cap">года в B-APPS, на системах, через которые банки ежедневно проводят документы и процессы</p>
-  </div>
-  <div>
-    <h2 data-rv data-i="expH">Где я этому научился</h2>
-    <p class="intro" data-i="intro">Основная работа у меня DamuBPM, платформа бизнес-процессов для банков и финансовых компаний.</p>
-    <ul id="expList"></ul>
-  </div>
-</div></section>
-
-<section class="projects band" id="projects"><div class="wrap">
-  <h2 data-rv id="projH">Пет-проект</h2>
-  <div id="projList"></div>
-  <div class="gh"><h3 data-i="ghH">Код на GitHub</h3><div id="ghList"></div></div>
-</div></section>
-
-<section class="how band"><div class="wrap">
-  <h2 data-rv data-i="howH">Как будем работать</h2>
-  <ol class="route" id="steps"></ol>
-</div></section>
-
-<section class="faq band"><div class="wrap fg">
-  <div>
-    <h2 data-rv data-i="faqH">Спросите сами</h2>
-    <p class="lead" data-i="meta">В чате можно задать вопрос. Отвечу коротко, как в переписке.</p>
-  </div>
-  <div class="phone" aria-label="Chat">
-    <div class="screen">
-      <div class="chead"><span class="ava">М</span><div><b data-i="name">Мухамедали</b><small data-i="online">обычно отвечаю в течение дня</small></div></div>
-      <div class="msgs" id="msgs" aria-live="polite"></div>
-      <div class="chips" id="chips"></div>
-    </div>
-  </div>
-</div></section>
-
-<section class="contact band" id="contact"><div class="wrap">
-  <h2 data-rv data-i="cH">Расскажите, что нужно сделать</h2>
-  <div class="cg">
-    <div>
-      <p class="lead" data-i="cP">Пара предложений о задаче уже хватит.</p>
-      <div class="links">
-        <a href="https://t.me/kaiirashoov">Telegram <span>@kaiirashoov</span></a>
-        <a href="https://wa.me/77077922930">WhatsApp <span>+7 707 792 29 30</span></a>
-        <a href="mailto:alibeisenov5@gmail.com">Email <span>alibeisenov5@gmail.com</span></a>
-        <a href="https://www.threads.net/@kaiirashoov">Threads <span>@kaiirashoov</span></a>
-        <a href="https://github.com/iamkokonai">GitHub <span>iamkokonai</span></a>
+<main>
+<section class="hero">
+  <div class="wrap hgrid">
+    <div class="htext">
+      <p class="eyebrow" data-i="eyebrow">Семей · вся Казахстан · онлайн</p>
+      <h1 data-i="h1">Боты и сайты, которые принимают заказы, пока вы заняты делом</h1>
+      <p class="lead" data-i="lead">Telegram и WhatsApp боты, лендинги под рекламу и личные кабинеты для малого бизнеса. Делаю сам, без посредников и менеджеров.</p>
+      <div class="ctas">
+        <a class="btn wa" data-wa href="https://wa.me/77077922930" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i="ctaWa">Обсудить в WhatsApp</span></a>
+        <a class="btn ghost" href="#cases" data-i="ctaWork">Посмотреть работы</a>
       </div>
+      <ul class="facts" id="facts"></ul>
     </div>
-    <!-- Куда отправлять заявки: адрес в data-endpoint (Cloudflare Worker из папки worker/ или Formspree).
-         Пока адрес пустой, форма открывает Telegram и копирует текст заявки. -->
-    <form class="form" id="leadForm" data-endpoint="" novalidate>
-      <label><span data-i="fName">Как вас зовут</span><input id="fName" name="name" autocomplete="name" required maxlength="80"></label>
-      <label><span data-i="fContact">Телефон или Telegram для ответа</span><input id="fContact" name="contact" autocomplete="tel" required maxlength="80"></label>
-      <label><span data-i="fMsg">Что нужно сделать</span><textarea id="fMsg" name="message" required maxlength="2000" rows="3"></textarea></label>
-      <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
-      <button class="send" type="submit"><span data-i="fSend">Отправить заявку</span> →</button>
-      <p class="status" id="formStatus" role="status" aria-live="polite"></p>
-    </form>
+    <div class="phone" aria-label="Пример работы бота">
+      <div class="pbar"><i></i><div><b data-i="botName">Кондитерская «Бал»</b><small data-i="botSub">бот · онлайн</small></div></div>
+      <div class="chat" id="chat" aria-live="polite"></div>
+      <p class="pmark" data-i="demoMark">Пример. Так работает бот для кондитерской.</p>
+    </div>
   </div>
-</div></section>
-<footer data-i="foot">Мухамедали Кайрашов, Семей, 2026</footer>
+  <svg class="bridge" id="bridge" viewBox="0 0 1440 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+</section>
 
-<script src="main.js?v=6"></script>
+<section class="pains wrap">
+  <h2 data-i="painH">Знакомо?</h2>
+  <ul class="plist" id="pains"></ul>
+</section>
+
+<section class="wrap" id="services">
+  <div class="shead"><h2 data-i="svcH">Что я делаю</h2><p data-i="svcP">Каждая услуга под конкретный результат. Цена «от» указана честно, точную назову после короткого разговора.</p></div>
+  <div class="cards" id="svc"></div>
+</section>
+
+<section class="wrap" id="cases">
+  <div class="shead"><h2 data-i="caseH">Работы</h2><p data-i="caseP">Что уже сделано и где я набирался опыта.</p></div>
+  <div id="caseList"></div>
+</section>
+
+<section class="wrap reviews" id="reviews" hidden>
+  <div class="shead"><h2 data-i="revH">Отзывы</h2></div>
+  <div class="rlist" id="revList"></div>
+</section>
+
+<section class="wrap" id="prices">
+  <div class="shead"><h2 data-i="priceH">Цены и сроки</h2><p data-i="priceP">Цена фиксируется до начала работы и потом не растёт.</p></div>
+  <div class="ptable" id="ptable"></div>
+</section>
+
+<section class="wrap" id="how">
+  <div class="shead"><h2 data-i="howH">Как работаем</h2></div>
+  <ol class="steps" id="steps"></ol>
+</section>
+
+<section class="wrap" id="faq">
+  <div class="shead"><h2 data-i="faqH">Частые вопросы</h2></div>
+  <div class="faq" id="faqList"></div>
+</section>
+
+<section class="final" id="contact">
+  <div class="wrap">
+    <h2 data-i="finH">Расскажите задачу. В тот же день отвечу с ценой и сроками</h2>
+    <p data-i="finP">Пары предложений своими словами достаточно. Техническое задание не нужно.</p>
+    <div class="ctas">
+      <a class="btn wa big" data-wa href="https://wa.me/77077922930" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i="ctaWa">Обсудить в WhatsApp</span></a>
+      <a class="btn ghost big" href="https://t.me/kaiirashoov" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-tg"/></svg><span>Telegram</span></a>
+    </div>
+    <ul class="clinks">
+      <li><a href="tel:+77077922930">+7 707 792 29 30</a></li>
+      <li><a href="mailto:alibeisenov5@gmail.com">alibeisenov5@gmail.com</a></li>
+      <li><a href="https://www.threads.net/@kaiirashoov" target="_blank" rel="noopener">Threads @kaiirashoov</a></li>
+      <li><a href="https://github.com/iamkokonai" target="_blank" rel="noopener">GitHub</a></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="foot wrap"><span data-i="foot">Мухамедали Кайрашов · Семей, 2026</span></footer>
+
+<a class="sticky btn wa" data-wa href="https://wa.me/77077922930" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i="ctaSticky">Написать в WhatsApp</span></a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z"/></symbol>
+  <symbol id="i-tg" viewBox="0 0 24 24"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.4-.1-.6-.6-.2L6.5 13.2 1.8 11.7c-1-.3-1-1 .2-1.5L20.6 3c.9-.3 1.6.2 1.3 1.3Z"/></symbol>
+</svg>
+
+<script src="main.js?v=7"></script>
 </body>
 </html>
