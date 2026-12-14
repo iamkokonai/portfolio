@@ -3,7 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Мухамедали — разработчик</title>
+<title>Мухамедали — разработчик сайтов и Telegram-ботов в Семее</title>
+<meta name="description" content="Fullstack-разработчик из Семея. Делаю сайты, лендинги, Telegram-боты и веб-приложения для бизнеса в Казахстане. Отвечаю в течение дня.">
+<link rel="canonical" href="https://iamkokonai.github.io/portfolio/">
+<meta name="theme-color" content="#0f4c5c">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Мухамедали — разработчик">
+<meta property="og:title" content="Мухамедали — сайты и Telegram-боты для бизнеса">
+<meta property="og:description" content="Fullstack-разработчик из Семея. Сайты, лендинги, боты и веб-приложения. Напишите пару слов о задаче, отвечу в течение дня.">
+<meta property="og:url" content="https://iamkokonai.github.io/portfolio/">
+<meta property="og:image" content="https://iamkokonai.github.io/portfolio/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="kk_KZ">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Мухамедали Кайрашов","alternateName":"Mukhamedali Kairashov","jobTitle":"Fullstack-разработчик","url":"https://iamkokonai.github.io/portfolio/","address":{"@type":"PostalAddress","addressLocality":"Семей","addressCountry":"KZ"},"knowsAbout":["Веб-разработка","Telegram-боты","React","Angular","FastAPI","PostgreSQL"],"sameAs":["https://github.com/iamkokonai"]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&amp;display=swap" rel="stylesheet">
@@ -68,6 +88,7 @@ a{color:inherit}
 :root[data-theme=dark] .chips button{border-color:#5fa8b6}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .chips button{border-color:#5fa8b6}}
 .chips button:disabled{opacity:.35;cursor:default}
+@media(max-width:520px){.screen{height:460px}.phone{border-radius:36px}.screen{border-radius:26px}}
 .chips button:not(:disabled):hover{background:var(--sun);border-color:var(--sun);color:#17222a}
 </style>
     <div class="phone" aria-label="Chat">
@@ -151,7 +172,7 @@ a{color:inherit}
 </div></section>
 
 <style>
-.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:end}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:start}
 @media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
 .contact h2{font-size:clamp(36px,5.6vw,66px)}
 .contact p{color:var(--mute);max-width:44ch;margin:20px 0 0}
@@ -161,12 +182,35 @@ a{color:inherit}
 .links a.main{background:var(--sun);border-color:var(--sun);color:#17222a}.links a.main span{color:#17222a}
 .links a:hover{border-color:var(--sun)}
 .note{font-size:13px;color:var(--mute);margin-top:6px}
+.form{display:grid;gap:12px;margin-top:28px;max-width:520px}
+.form label{display:grid;gap:4px;font-size:15px;font-weight:500}
+.form input,.form textarea{font:16px/1.4 "Golos Text",system-ui,sans-serif;color:var(--ink);background:var(--paper);border:2px solid var(--rule);border-radius:12px;padding:12px 14px;width:100%}
+.form textarea{min-height:120px;resize:vertical}
+.form input:focus,.form textarea:focus{outline:none;border-color:var(--river)}
+:root[data-theme=dark] .form input:focus,:root[data-theme=dark] .form textarea:focus{border-color:var(--sun)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .form input:focus,:root:not([data-theme=light]) .form textarea:focus{border-color:var(--sun)}}
+.form .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form .btn{justify-self:start;cursor:pointer;font-family:inherit}
+.form .btn[disabled]{opacity:.6;cursor:progress}
+.form .status{margin:0;font-size:15px;min-height:1.6em}
+.form .status.ok{color:#1f8a5a}.form .status.err{color:#c0392b}
+@media(max-width:520px){.form .btn{justify-self:stretch;justify-content:center}}
 footer{padding:28px max(5vw,16px);border-top:1px solid var(--rule);color:var(--mute);font-size:14px;text-align:center}
 </style>
 <section class="contact band" id="contact"><div class="wrap">
   <div>
     <h2 data-i="cH">Расскажите, что нужно сделать</h2>
     <p data-i="cP">Пара предложений о задаче уже хватит. Я отвечу в течение дня, задам вопросы и назову цену со сроками.</p>
+    <!-- Куда отправлять заявки: адрес в data-endpoint (Cloudflare Worker из папки worker/ или Formspree).
+         Пока адрес пустой, форма открывает Telegram и копирует текст заявки. -->
+    <form class="form" id="leadForm" data-endpoint="" novalidate>
+      <label><span data-i="fName">Как вас зовут</span><input name="name" autocomplete="name" required maxlength="80"></label>
+      <label><span data-i="fContact">Телефон или Telegram для ответа</span><input name="contact" autocomplete="tel" required maxlength="80" placeholder="+7 7__ ___ __ __ / @username"></label>
+      <label><span data-i="fMsg">Что нужно сделать</span><textarea name="message" required maxlength="2000"></textarea></label>
+      <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+      <button class="btn" type="submit" data-i="fSend">Отправить заявку</button>
+      <p class="status" id="formStatus" role="status" aria-live="polite"></p>
+    </form>
   </div>
   <div>
     <div class="links">

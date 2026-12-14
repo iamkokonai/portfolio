@@ -11,6 +11,7 @@ ru:{name:'Мухамедали',nav1:'Что делаю',nav2:'Проекты',n
  intro:'Основная работа у меня DamuBPM, платформа бизнес-процессов для банков и финансовых компаний. Пишу и фронтенд, и бэкенд. На проекте ERAS веду команду младших разработчиков.',
  projH:'Пет-проект',howH:'Как будем работать',cH:'Расскажите, что нужно сделать',
  cP:'Пары предложений о задаче уже хватит. Я отвечу в течение дня, задам вопросы и назову цену со сроками.',
+ title:'Мухамедали — разработчик сайтов и Telegram-ботов в Семее',fName:'Как вас зовут',fContact:'Телефон или Telegram для ответа',fMsg:'Что нужно сделать',fSend:'Отправить заявку',fSending:'Отправляю…',fOk:'Спасибо! Заявка у меня, отвечу в течение дня.',fErr:'Не получилось отправить. Напишите мне в Telegram, ссылка рядом.',fFill:'Заполните все три поля, пожалуйста.',fCopied:'Текст заявки скопирован. Вставьте его в открывшийся чат Telegram.',fLead:'Заявка с сайта',
  note:'Telegram, WhatsApp и Threads пока заглушки.',foot:'Мухамедали Кайрашов, Семей, 2026',
  open:'Открыть kokonaihub.com',
  do:[['Сайты и лендинги','Страница под рекламу в Threads или Instagram, сайт компании, каталог. Заявки с формы сразу приходят вам в Telegram.','от нескольких дней'],
@@ -44,6 +45,7 @@ kk:{name:'Мұхамедали',nav1:'Не істеймін',nav2:'Жобала�
  intro:'Негізгі жұмысым DamuBPM: банктер мен қаржы компанияларына арналған бизнес-процестер платформасы. Фронтендті де, бэкендті де жазамын. ERAS жобасында кіші әзірлеушілер командасын басқарамын.',
  projH:'Жеке жоба',howH:'Қалай жұмыс істейміз',cH:'Не істеу керек екенін айтыңыз',
  cP:'Тапсырма туралы бір-екі сөйлем жеткілікті. Бір күн ішінде жауап беріп, сұрақтарымды қойып, баға мен мерзімді айтамын.',
+ title:'Мұхамедали — Семейдегі сайт пен Telegram-бот әзірлеушісі',fName:'Атыңыз',fContact:'Жауап беру үшін телефон немесе Telegram',fMsg:'Не істеу керек',fSend:'Өтінім жіберу',fSending:'Жіберіп жатырмын…',fOk:'Рақмет! Өтініміңіз келді, бір күн ішінде жауап беремін.',fErr:'Жіберу мүмкін болмады. Telegram-ға жазыңыз, сілтеме қасында.',fFill:'Үш өрісті де толтырыңыз.',fCopied:'Өтінім мәтіні көшірілді. Ашылған Telegram чатына қойыңыз.',fLead:'Сайттан өтінім',
  note:'Telegram, WhatsApp және Threads сілтемелері әзірге уақытша.',foot:'Мұхамедали Қайрашов, Семей, 2026',
  open:'kokonaihub.com ашу',
  do:[['Сайттар мен лендингтер','Threads не Instagram жарнамасына арналған бет, компания сайты, каталог. Формадағы өтінімдер бірден Telegram-ыңызға келеді.','бірнеше күннен'],
@@ -77,6 +79,7 @@ en:{name:'Mukhamedali',nav1:'What I do',nav2:'Projects',nav3:'Contact',
  intro:'My main work is DamuBPM, a business process platform for banks and financial companies. I write both the frontend and the backend. On the ERAS project I lead a team of junior developers.',
  projH:'Side project',howH:"How we'll work",cH:'Tell me what you need',
  cP:"A couple of sentences about the task is enough. I'll reply within a day, ask a few questions and give you a price and a deadline.",
+ title:'Mukhamedali — websites and Telegram bots, Semey',fName:'Your name',fContact:'Phone or Telegram for my reply',fMsg:'What do you need',fSend:'Send request',fSending:'Sending…',fOk:"Thanks! I've got your request and will reply within a day.",fErr:"Couldn't send it. Please message me on Telegram, the link is next to the form.",fFill:'Please fill in all three fields.',fCopied:'Your request is copied. Paste it into the Telegram chat that just opened.',fLead:'Request from the website',
  note:'Telegram, WhatsApp and Threads links are placeholders for now.',foot:'Mukhamedali Kairashov, Semey, 2026',
  open:'Open kokonaihub.com',
  do:[['Websites and landing pages','A page for your Threads or Instagram ads, a company site, a catalog. Form requests land straight in your Telegram.','from a few days'],
@@ -117,6 +120,7 @@ const add=(t,c)=>{const d=document.createElement('div');d.className='m '+c;d.tex
 function render(lang){
   L=T[lang]?lang:'ru';const t=T[L];
   document.documentElement.lang=L==='kk'?'kk':L;
+  document.title=t.title;
   for(const el of document.querySelectorAll('[data-i]'))if(t[el.dataset.i]!=null)el.textContent=t[el.dataset.i];
   for(const b of document.querySelectorAll('#lang button'))b.setAttribute('aria-pressed',b.dataset.l===L);
   $('doList').innerHTML=t.do.map(d=>`<div class="row"><h3>${d[0]}</h3><p>${d[1]}</p><span>${d[2]}</span></div>`).join('');
@@ -138,6 +142,32 @@ chips.addEventListener('click',e=>{
   timer=setTimeout(()=>{tp.remove();add(a,'a');busy=false},700);
 });
 $('lang').addEventListener('click',e=>{const b=e.target.closest('button');if(b)render(b.dataset.l)});
+
+/* Форма заявки */
+const form=$('leadForm'),fstat=$('formStatus');
+const TG='https://t.me/username';
+form.addEventListener('submit',async e=>{
+  e.preventDefault();const t=T[L];
+  const d=Object.fromEntries(new FormData(form));
+  if(d.website)return; // бот заполнил скрытое поле
+  for(const k of ['name','contact','message'])d[k]=(d[k]||'').trim();
+  if(!d.name||!d.contact||!d.message){fstat.className='status err';fstat.textContent=t.fFill;return}
+  const btn=form.querySelector('button');
+  const ep=form.dataset.endpoint;
+  if(!ep){
+    const text=`${t.fLead}\n${d.name}\n${d.contact}\n\n${d.message}`;
+    try{await navigator.clipboard.writeText(text)}catch(_){}
+    window.open(TG,'_blank','noopener');
+    fstat.className='status ok';fstat.textContent=t.fCopied;return;
+  }
+  btn.disabled=true;btn.textContent=t.fSending;fstat.className='status';fstat.textContent='';
+  try{
+    const r=await fetch(ep,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({name:d.name,contact:d.contact,message:d.message,lang:L,page:location.href})});
+    if(!r.ok)throw new Error(r.status);
+    form.reset();fstat.className='status ok';fstat.textContent=t.fOk;
+  }catch(_){fstat.className='status err';fstat.textContent=t.fErr}
+  finally{btn.disabled=false;btn.textContent=t.fSend}
+});
 
 let saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
 render(saved||'ru');
