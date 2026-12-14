@@ -5,7 +5,7 @@ const T={
 ru:{name:'Мухамедали',nav1:'Что делаю',nav2:'Проекты',nav3:'Написать',
  h1:'Делаю сайты и ботов для бизнеса в Казахстане',
  lead:'Я fullstack-разработчик из Семея. Днём пишу системы для банков, а для малого бизнеса делаю то, что приносит заявки и экономит время.',
- night:'Семей засыпает. Ваш бот продолжает принимать заявки.',mf:'Сайт, который просто висит в интернете, ничего не даёт. Я делаю так, чтобы он приводил клиентов, отвечал им даже ночью и экономил ваше время.',faqH:'Спросите сами',cta:'Рассказать о задаче',meta:'В чате можно задать вопрос. Отвечу коротко, как в переписке.',where:'Семей, Казахстан · беру заказы',doLead:'Нажмите на услугу, откроется живой пример.',fHello:'Салем! Как вас зовут и чем помочь?',
+ night:'Семей засыпает. Ваш бот продолжает принимать заявки.',mf:'Сайт, который просто висит в интернете, ничего не даёт. Я делаю так, чтобы он приводил клиентов, отвечал им даже ночью и экономил ваше время.',faqH:'Спросите сами',ghH:'Код на GitHub',ghLoad:'Загружаю репозитории…',ghAll:'Все репозитории на GitHub',cta:'Рассказать о задаче',meta:'В чате можно задать вопрос. Отвечу коротко, как в переписке.',where:'Семей, Казахстан · беру заказы',doLead:'Нажмите на услугу, откроется живой пример.',fHello:'Салем! Как вас зовут и чем помочь?',
  online:'обычно отвечаю в течение дня',typing:'печатает…',
  doH:'Что я делаю',expH:'Где я этому научился',big:'2,5+',
  cap:'года в B-APPS, на системах, через которые банки ежедневно проводят документы и процессы',
@@ -38,7 +38,7 @@ ru:{name:'Мухамедали',nav1:'Что делаю',nav2:'Проекты',n
 kk:{name:'Мұхамедали',nav1:'Не істеймін',nav2:'Жобалар',nav3:'Жазу',
  h1:'Қазақстандағы бизнеске сайттар мен боттар жасаймын',
  lead:'Мен Семейдегі fullstack-әзірлеушімін. Күндіз банктерге жүйелер жазамын, ал шағын бизнеске өтінім әкелетін және уақытты үнемдейтін шешімдер жасаймын.',
- night:'Семей ұйықтап жатыр. Ал сіздің ботыңыз өтінім қабылдауды жалғастырады.',mf:'Интернетте жай ғана тұрған сайт ештеңе бермейді. Мен оның клиент әкелуін, түнде де жауап беруін және уақытыңызды үнемдеуін қамтамасыз етемін.',faqH:'Өзіңіз сұраңыз',cta:'Тапсырма туралы айту',meta:'Чатта сұрақ қоюға болады. Хат алмасқандай қысқа жауап беремін.',where:'Семей, Қазақстан · тапсырыс қабылдаймын',doLead:'Қызметті басыңыз, тірі мысал ашылады.',fHello:'Сәлем! Атыңыз кім және немен көмектесейін?',
+ night:'Семей ұйықтап жатыр. Ал сіздің ботыңыз өтінім қабылдауды жалғастырады.',mf:'Интернетте жай ғана тұрған сайт ештеңе бермейді. Мен оның клиент әкелуін, түнде де жауап беруін және уақытыңызды үнемдеуін қамтамасыз етемін.',faqH:'Өзіңіз сұраңыз',ghH:'GitHub-тағы код',ghLoad:'Репозиторийлерді жүктеп жатырмын…',ghAll:'GitHub-тағы барлық репозиторий',cta:'Тапсырма туралы айту',meta:'Чатта сұрақ қоюға болады. Хат алмасқандай қысқа жауап беремін.',where:'Семей, Қазақстан · тапсырыс қабылдаймын',doLead:'Қызметті басыңыз, тірі мысал ашылады.',fHello:'Сәлем! Атыңыз кім және немен көмектесейін?',
  online:'әдетте бір күн ішінде жауап беремін',typing:'жазып жатыр…',
  doH:'Не істеймін',expH:'Мұны қайда үйрендім',big:'2,5+',
  cap:'жыл B-APPS-та, банктер күн сайын құжаттары мен процестерін жүргізетін жүйелерде',
@@ -71,7 +71,7 @@ kk:{name:'Мұхамедали',nav1:'Не істеймін',nav2:'Жобала�
 en:{name:'Mukhamedali',nav1:'What I do',nav2:'Projects',nav3:'Contact',
  h1:'I build websites and bots for businesses in Kazakhstan',
  lead:"I'm a fullstack developer from Semey. By day I build systems for banks. For small businesses I make things that bring in leads and save time.",
- night:'Semey falls asleep. Your bot keeps taking orders.',mf:'A website that just sits on the internet does nothing for you. I make sure it brings in clients, answers them even at night and saves your time.',faqH:'Ask me yourself',cta:'Tell me about your task',meta:"Ask me something in the chat. I'll keep it short, like a real conversation.",where:'Semey, Kazakhstan · taking orders',doLead:'Click a service to open a live example.',fHello:'Hi! What is your name and how can I help?',
+ night:'Semey falls asleep. Your bot keeps taking orders.',mf:'A website that just sits on the internet does nothing for you. I make sure it brings in clients, answers them even at night and saves your time.',faqH:'Ask me yourself',ghH:'Code on GitHub',ghLoad:'Loading repositories…',ghAll:'All repositories on GitHub',cta:'Tell me about your task',meta:"Ask me something in the chat. I'll keep it short, like a real conversation.",where:'Semey, Kazakhstan · taking orders',doLead:'Click a service to open a live example.',fHello:'Hi! What is your name and how can I help?',
  online:'usually replies within a day',typing:'typing…',
  doH:'What I do',expH:'Where I learned this',big:'2.5+',
  cap:'years at B-APPS, on systems banks use every day to run their documents and processes',
@@ -130,6 +130,23 @@ const P=[
   kk:['Жоба атауы','ТОЛТЫРУ: клиентке не өзіңізге арналған жоба. Не жасалды, тапсырыс беруші қандай нәтиже алды.','ТОЛТЫРУ: стек'],
   en:['Project name','TO FILL: client or own project. What was built and what result the client got.','TO FILL: stack']}
 ];
+/* Репозитории с GitHub: подтягиваются сами, без форков. Кэш на час. */
+const GH_USER='iamkokonai';
+let ghRepos=null;
+async function loadGh(){
+  try{const c=JSON.parse(localStorage.getItem('gh')||'null');if(c&&Date.now()-c.t<36e5){ghRepos=c.r;return}}catch(_){}
+  try{const r=await fetch(`https://api.github.com/users/${GH_USER}/repos?sort=pushed&per_page=30`);if(!r.ok)throw 0;
+    ghRepos=(await r.json()).filter(x=>!x.fork&&!x.archived&&x.name.toLowerCase()!==GH_USER).map(x=>({n:x.name,d:x.description||'',l:x.language||'',s:x.stargazers_count,u:x.html_url,h:x.homepage||'',p:x.pushed_at}));
+    try{localStorage.setItem('gh',JSON.stringify({t:Date.now(),r:ghRepos}))}catch(_){}}catch(_){ghRepos=[]}
+}
+function ghRender(){
+  const box=$('ghList');if(!box)return;const t=T[L];
+  if(ghRepos===null){box.innerHTML=`<p class="ghmute">${esc(t.ghLoad)}</p>`;return}
+  if(!ghRepos.length){box.innerHTML=`<p class="ghmute"><a href="https://github.com/${GH_USER}">${esc(t.ghAll)}</a></p>`;return}
+  const loc=L==='en'?'en-GB':L==='kk'?'kk-KZ':'ru-RU';
+  box.innerHTML=ghRepos.map(r=>`<a class="ghrow" href="${esc(r.h||r.u)}" target="_blank" rel="noopener"><span class="ghn">${esc(r.n)}</span><span class="ghd">${esc(r.d)}</span><span class="ghm">${esc([r.l,r.s?'★ '+r.s:'',new Date(r.p).toLocaleDateString(loc,{month:'short',year:'numeric'})].filter(Boolean).join(' · '))}</span></a>`).join('')+`<a class="ghall" href="https://github.com/${GH_USER}" target="_blank" rel="noopener">${esc(t.ghAll)} →</a>`;
+}
+loadGh().then(ghRender);
 const showDrafts=new URLSearchParams(location.search).has('draft');
 const projects=()=>P.filter(p=>showDrafts||!p.draft);
 const projCard=(p,t)=>{
@@ -215,6 +232,16 @@ $('tabs').addEventListener('click',e=>{const b=e.target.closest('.shead');if(!b)
   br.appendChild(el('path',{d:`M0 ${deck} H1440`,'stroke-width':9}));
   for(const p of pl){br.appendChild(el('path',{d:`M${p-16} ${deck+40} L${p-9} ${top-14} M${p+16} ${deck+40} L${p+9} ${top-14} M${p-12} ${top+40} H${p+12} M${p-14} ${top+150} H${p+14}`,'stroke-width':9}));
     br.appendChild(el('path',{d:`M${p-26} ${deck+60} H${p+26}`,'stroke-width':14}))}
+  /* Фиолетовая подсветка моста, включается в сумерках */
+  const lit=el('g',{id:'lit',fill:'none','stroke-linecap':'round',opacity:0});br.after(lit);
+  for(const s of spans){const d=`M${s[0]} ${s[1]} Q${s[2]} ${s[3]} ${s[4]} ${s[5]}`;
+    lit.appendChild(el('path',{d,stroke:'#a855f7','stroke-width':14,opacity:.22}));lit.appendChild(el('path',{d,stroke:'#e2c6ff','stroke-width':2.5}))}
+  for(const p of pl){for(const sx of [-1,1]){const d=`M${p+sx*16} ${deck+40} L${p+sx*9} ${top-14}`;
+    lit.appendChild(el('path',{d,stroke:'#a855f7','stroke-width':16,opacity:.25}));lit.appendChild(el('path',{d,stroke:'#d8b4fe','stroke-width':3}))}}
+  lit.appendChild(el('path',{d:`M0 ${deck+5} H1440`,stroke:'#e9d5ff','stroke-width':3,'stroke-dasharray':'2 16'}));
+  const litR=el('g',{id:'litR',opacity:0});$('refl').after(litR);
+  for(const p of pl)for(let i=0;i<12;i++){const w=34-i*2;litR.appendChild(el('rect',{class:'shim',x:p-w/2+(rnd()-.5)*10,y:684+i*14,width:w,height:4,rx:2,fill:'#b46cff',opacity:.6-i*.045}))}
+  for(let i=0;i<40;i++)litR.appendChild(el('rect',{class:'shim',x:i*36+rnd()*12,y:690+rnd()*14,width:10+rnd()*10,height:3,rx:1.5,fill:'#d8b4fe',opacity:.35}));
   const rf=$('refl');for(let i=0;i<14;i++){const w=160-i*9+rnd()*30;rf.appendChild(el('rect',{class:'shim',x:1080-w/2+(rnd()-.5)*30,y:676+i*11,width:w,height:4,rx:2,fill:'var(--glow)',opacity:.55-i*.03}))}
   const rd=$('reeds');for(let i=0;i<26;i++){const rx=20+i*22+rnd()*10,h=40+rnd()*50,bend=(rnd()-.3)*20;rd.appendChild(el('path',{d:`M${rx} ${805+rnd()*20} q${bend/2} ${-h/2} ${bend} ${-h}`,fill:'none'}))}
 }
@@ -239,7 +266,7 @@ $('tabs').addEventListener('click',e=>{const b=e.target.closest('.shead');if(!b)
       for(const n in DAY)hero.style.setProperty('--'+n,mix(DAY[n],NIGHT[n],k));
       $('sun').setAttribute('cy',560+k*190);$('glowC').style.opacity=1-k*.85;
       $('stars').style.opacity=sm(p,.25,.6);$('moon').style.opacity=sm(p,.35,.65);
-      $('lights').style.opacity=sm(p,.12,.4);$('refl').style.opacity=1-sm(p,.1,.5);
+      $('lights').style.opacity=sm(p,.12,.4);$('lit').style.opacity=sm(p,.15,.42);$('litR').style.opacity=sm(p,.2,.5);$('refl').style.opacity=1-sm(p,.1,.5);
       if(pinned){const f=sm(p,.42,.6);grid.style.opacity=1-f;grid.style.transform=`translateY(${-f*60}px)`;grid.style.pointerEvents=f>.5?'none':'';words($('night'),p,.55,.95)}
       else{grid.style.opacity='';grid.style.transform='';}
       const m=$('mf').getBoundingClientRect();words($('mfText'),cl(-m.top/(m.height-vh)),.05,.85);
@@ -271,6 +298,7 @@ function render(lang){
   const pr=projects();
   $('projH').textContent=pr.length>1?t.projH:t.projH1;
   $('projList').innerHTML=pr.map(p=>projCard(p,t)).join('');
+  ghRender();
   $('steps').innerHTML=t.steps.map((s,i)=>`<li data-n="${i+1}"><b>${s[0]}</b><span>${s[1]}</span></li>`).join('');
   clearTimeout(timer);busy=false;msgs.textContent='';
   add(t.start[0],'a');add(t.start[1],'q');add(t.start[2],'a');
@@ -291,7 +319,7 @@ $('lang').addEventListener('click',e=>{const b=e.target.closest('button');if(b)r
 
 /* Форма заявки */
 const form=$('leadForm'),fstat=$('formStatus');
-const TG='https://t.me/username';
+const TG='https://t.me/kaiirashoov';
 form.addEventListener('submit',async e=>{
   e.preventDefault();const t=T[L];
   const d=Object.fromEntries(new FormData(form));

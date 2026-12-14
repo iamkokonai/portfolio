@@ -137,6 +137,17 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .projects .tag{display:inline-block;margin-bottom:12px;font-size:13px;color:var(--sun)}
 .projects .p.draft{opacity:.7}
 
+.gh{margin-top:72px}
+.gh h3{font-size:clamp(24px,2.6vw,34px);margin-bottom:20px}
+.ghrow{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr) auto;gap:8px 24px;align-items:baseline;padding:18px 0;border-top:1px solid var(--line);text-decoration:none;transition:color .2s}
+.ghrow:hover .ghn{color:var(--sun)}
+.ghn{font-family:var(--disp);font-weight:300;font-size:20px;transition:color .2s;overflow-wrap:anywhere}
+.ghd{color:var(--mute);font-size:15px}
+.ghm{color:var(--mute);font-size:13px;white-space:nowrap}
+@media(max-width:760px){.ghrow{grid-template-columns:minmax(0,1fr)}.ghm{white-space:normal}}
+.ghall{display:inline-block;margin-top:18px;padding-top:18px;border-top:1px solid var(--line);width:100%;text-decoration:none;color:var(--sun)}
+.ghmute{color:var(--mute)}
+
 /* ---------- how ---------- */
 .how{border-top:1px solid var(--line)}
 .route{list-style:none;margin:64px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
