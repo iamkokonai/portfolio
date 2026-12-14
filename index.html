@@ -26,8 +26,8 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4">
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&amp;family=Unbounded:wght@300;400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 
@@ -51,51 +51,32 @@
     <path d="M0 900 V790 C120 770 220 800 330 790 S520 760 600 800 L640 900z" fill="var(--land)"/>
     <g stroke="var(--land)" stroke-width="3" stroke-linecap="round" id="reeds"></g>
   </svg>
-
-  <div class="top"><a class="logo" href="#"><i>М</i><span data-i="name">Мухамедали</span></a><nav><a href="#do" data-i="nav1">Что делаю</a><a href="#projects" data-i="nav2">Проекты</a><a href="#contact" data-i="nav3">Написать</a></nav><div class="lang" id="lang" role="group" aria-label="Язык / Тіл / Language"><button type="button" id="l-kk" data-l="kk">Қаз</button><button type="button" id="l-ru" data-l="ru" aria-pressed="true">Рус</button><button type="button" id="l-en" data-l="en">Eng</button></div></div>
-
+  <div class="top"><a class="logo" href="#" data-i="name">Мухамедали</a><nav><a href="#do" data-i="nav1">Что делаю</a><a href="#projects" data-i="nav2">Проекты</a><a href="#contact" data-i="nav3">Написать</a></nav><div class="lang" id="lang" role="group" aria-label="Язык / Тіл / Language"><button type="button" id="l-kk" data-l="kk">Қаз</button><button type="button" id="l-ru" data-l="ru" aria-pressed="true">Рус</button><button type="button" id="l-en" data-l="en">Eng</button></div></div>
   <div class="hgrid">
-    <div>
-      <div class="where"><b></b><span data-i="where">Семей, Казахстан · беру заказы</span></div>
-      <h1 data-i="h1">Делаю сайты и ботов для бизнеса в Казахстане</h1>
-      <p class="sub" data-i="lead">Я fullstack-разработчик из Семея. Днём пишу системы для банков, а для малого бизнеса делаю то, что приносит заявки и экономит время.</p>
-      <a class="btn" href="#contact" data-i="cta">Рассказать о задаче</a>
-      <p class="meta" data-i="meta">В чате можно задать вопрос. Отвечу коротко, как в переписке.</p>
-    </div>
-    <div class="phone" aria-label="Chat">
-      <div class="screen">
-        <div class="chead"><span class="ava">М</span><div><b data-i="name">Мухамедали</b><small data-i="online">обычно отвечаю в течение дня</small></div></div>
-        <div class="msgs" id="msgs" aria-live="polite"></div>
-        <div class="chips" id="chips"></div>
-      </div>
-    </div>
+    <h1 data-i="h1">Делаю сайты и ботов для бизнеса в Казахстане</h1>
+    <p class="sub" data-i="lead">Я fullstack-разработчик из Семея. Днём пишу системы для банков, а для малого бизнеса делаю то, что приносит заявки и экономит время.</p>
   </div>
   <p class="night" id="night" aria-hidden="true"></p>
+  <span class="hint" aria-hidden="true"></span>
 </header>
 </div>
 
-<section class="mf" id="mf"><div class="mfin"><p id="mfText">Сайт, который просто висит в интернете, ничего не даёт. Я делаю так, чтобы он приводил клиентов, отвечал им даже ночью и экономил ваше время.</p></div></section>
+<section class="mf" id="mf"><div class="mfin"><p id="mfText">Сайт, который просто висит в интернете, ничего не даёт.</p></div></section>
 
-<section class="band" id="do"><div class="wrap">
+<section class="band do" id="do"><div class="wrap">
   <h2 data-rv data-i="doH">Что я делаю</h2>
-  <p class="lead" data-i="doLead">Нажмите на услугу справа появится живой пример. Всё кликается.</p>
-  <div class="svc" data-rv>
-    <div class="tabs" id="tabs" role="tablist"></div>
-    <div class="demo">
-      <div class="win" id="win" role="tabpanel"></div>
-      <p class="dcap" id="dcap"></p>
-    </div>
-  </div>
+  <p class="lead" data-i="doLead">Выберите услугу, и появится живой пример.</p>
+  <div class="svc" id="tabs" data-rv></div>
 </div></section>
 
 <section class="exp band" id="exp"><div class="wrap g">
   <div>
-    <h2 data-rv data-i="expH">Где я этому научился</h2>
     <div class="big" data-i="big" data-rv>2,5+</div>
     <p class="cap" data-i="cap">года в B-APPS, на системах, через которые банки ежедневно проводят документы и процессы</p>
   </div>
   <div>
-    <p class="intro" data-i="intro">Основная работа у меня DamuBPM, платформа бизнес-процессов для банков и финансовых компаний. Пишу и фронтенд, и бэкенд. На проекте ERAS веду команду младших разработчиков.</p>
+    <h2 data-rv data-i="expH">Где я этому научился</h2>
+    <p class="intro" data-i="intro">Основная работа у меня DamuBPM, платформа бизнес-процессов для банков и финансовых компаний.</p>
     <ul id="expList"></ul>
   </div>
 </div></section>
@@ -110,35 +91,47 @@
   <ol class="route" id="steps"></ol>
 </div></section>
 
-<section class="contact band" id="contact"><div class="wrap">
+<section class="faq band"><div class="wrap fg">
   <div>
-    <h2 data-rv data-i="cH">Расскажите, что нужно сделать</h2>
-    <p class="lead" data-i="cP">Пара предложений о задаче уже хватит. Я отвечу в течение дня, задам вопросы и назову цену со сроками.</p>
-    <div class="links" data-rv>
-      <a class="main" href="https://t.me/username">Telegram <span>@username</span></a>
-      <a href="https://wa.me/77000000000">WhatsApp <span>+7 700 000 00 00</span></a>
-      <a href="https://www.threads.net/@username">Threads <span>@username</span></a>
-      <a href="https://github.com/iamkokonai">GitHub <span>iamkokonai</span></a>
-    </div>
-    <p class="note" data-i="note">Telegram, WhatsApp и Threads пока заглушки.</p>
+    <h2 data-rv data-i="faqH">Спросите сами</h2>
+    <p class="lead" data-i="meta">В чате можно задать вопрос. Отвечу коротко, как в переписке.</p>
   </div>
-  <div class="chat" data-rv>
-    <div class="chead"><span class="ava">М</span><div><b data-i="name">Мухамедали</b><small data-i="online">обычно отвечаю в течение дня</small></div></div>
+  <div class="phone" aria-label="Chat">
+    <div class="screen">
+      <div class="chead"><span class="ava">М</span><div><b data-i="name">Мухамедали</b><small data-i="online">обычно отвечаю в течение дня</small></div></div>
+      <div class="msgs" id="msgs" aria-live="polite"></div>
+      <div class="chips" id="chips"></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="contact band" id="contact"><div class="wrap">
+  <h2 data-rv data-i="cH">Расскажите, что нужно сделать</h2>
+  <div class="cg">
+    <div>
+      <p class="lead" data-i="cP">Пара предложений о задаче уже хватит.</p>
+      <div class="links">
+        <a href="https://t.me/username">Telegram <span>@username</span></a>
+        <a href="https://wa.me/77000000000">WhatsApp <span>+7 700 000 00 00</span></a>
+        <a href="https://www.threads.net/@username">Threads <span>@username</span></a>
+        <a href="https://github.com/iamkokonai">GitHub <span>iamkokonai</span></a>
+      </div>
+      <p class="note" data-i="note">Telegram, WhatsApp и Threads пока заглушки.</p>
+    </div>
     <!-- Куда отправлять заявки: адрес в data-endpoint (Cloudflare Worker из папки worker/ или Formspree).
          Пока адрес пустой, форма открывает Telegram и копирует текст заявки. -->
     <form class="form" id="leadForm" data-endpoint="" novalidate>
-      <div class="m a" data-i="fHello">Салем! Как вас зовут и чем помочь?</div>
       <label><span data-i="fName">Как вас зовут</span><input id="fName" name="name" autocomplete="name" required maxlength="80"></label>
-      <label><span data-i="fContact">Телефон или Telegram для ответа</span><input id="fContact" name="contact" autocomplete="tel" required maxlength="80" placeholder="+7 7__ ___ __ __ / @username"></label>
-      <label><span data-i="fMsg">Что нужно сделать</span><textarea id="fMsg" name="message" required maxlength="2000"></textarea></label>
+      <label><span data-i="fContact">Телефон или Telegram для ответа</span><input id="fContact" name="contact" autocomplete="tel" required maxlength="80"></label>
+      <label><span data-i="fMsg">Что нужно сделать</span><textarea id="fMsg" name="message" required maxlength="2000" rows="3"></textarea></label>
       <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
-      <button class="btn" type="submit" data-i="fSend">Отправить заявку</button>
+      <button class="send" type="submit"><span data-i="fSend">Отправить заявку</span> →</button>
       <p class="status" id="formStatus" role="status" aria-live="polite"></p>
     </form>
   </div>
 </div></section>
 <footer data-i="foot">Мухамедали Кайрашов, Семей, 2026</footer>
 
-<script src="main.js?v=4"></script>
+<script src="main.js?v=5"></script>
 </body>
 </html>

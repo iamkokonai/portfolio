@@ -5,7 +5,7 @@ const T={
 ru:{name:'Мухамедали',nav1:'Что делаю',nav2:'Проекты',nav3:'Написать',
  h1:'Делаю сайты и ботов для бизнеса в Казахстане',
  lead:'Я fullstack-разработчик из Семея. Днём пишу системы для банков, а для малого бизнеса делаю то, что приносит заявки и экономит время.',
- night:'Семей засыпает. Ваш бот продолжает принимать заявки.',mf:'Сайт, который просто висит в интернете, ничего не даёт. Я делаю так, чтобы он приводил клиентов, отвечал им даже ночью и экономил ваше время.',cta:'Рассказать о задаче',meta:'В чате можно задать вопрос. Отвечу коротко, как в переписке.',where:'Семей, Казахстан · беру заказы',doLead:'Выберите услугу, и появится живой пример. Всё нажимается.',fHello:'Салем! Как вас зовут и чем помочь?',
+ night:'Семей засыпает. Ваш бот продолжает принимать заявки.',mf:'Сайт, который просто висит в интернете, ничего не даёт. Я делаю так, чтобы он приводил клиентов, отвечал им даже ночью и экономил ваше время.',faqH:'Спросите сами',cta:'Рассказать о задаче',meta:'В чате можно задать вопрос. Отвечу коротко, как в переписке.',where:'Семей, Казахстан · беру заказы',doLead:'Нажмите на услугу, откроется живой пример.',fHello:'Салем! Как вас зовут и чем помочь?',
  online:'обычно отвечаю в течение дня',typing:'печатает…',
  doH:'Что я делаю',expH:'Где я этому научился',big:'2,5+',
  cap:'года в B-APPS, на системах, через которые банки ежедневно проводят документы и процессы',
@@ -38,7 +38,7 @@ ru:{name:'Мухамедали',nav1:'Что делаю',nav2:'Проекты',n
 kk:{name:'Мұхамедали',nav1:'Не істеймін',nav2:'Жобалар',nav3:'Жазу',
  h1:'Қазақстандағы бизнеске сайттар мен боттар жасаймын',
  lead:'Мен Семейдегі fullstack-әзірлеушімін. Күндіз банктерге жүйелер жазамын, ал шағын бизнеске өтінім әкелетін және уақытты үнемдейтін шешімдер жасаймын.',
- night:'Семей ұйықтап жатыр. Ал сіздің ботыңыз өтінім қабылдауды жалғастырады.',mf:'Интернетте жай ғана тұрған сайт ештеңе бермейді. Мен оның клиент әкелуін, түнде де жауап беруін және уақытыңызды үнемдеуін қамтамасыз етемін.',cta:'Тапсырма туралы айту',meta:'Чатта сұрақ қоюға болады. Хат алмасқандай қысқа жауап беремін.',where:'Семей, Қазақстан · тапсырыс қабылдаймын',doLead:'Қызметті таңдаңыз, тірі мысал шығады. Бәрін басуға болады.',fHello:'Сәлем! Атыңыз кім және немен көмектесейін?',
+ night:'Семей ұйықтап жатыр. Ал сіздің ботыңыз өтінім қабылдауды жалғастырады.',mf:'Интернетте жай ғана тұрған сайт ештеңе бермейді. Мен оның клиент әкелуін, түнде де жауап беруін және уақытыңызды үнемдеуін қамтамасыз етемін.',faqH:'Өзіңіз сұраңыз',cta:'Тапсырма туралы айту',meta:'Чатта сұрақ қоюға болады. Хат алмасқандай қысқа жауап беремін.',where:'Семей, Қазақстан · тапсырыс қабылдаймын',doLead:'Қызметті басыңыз, тірі мысал ашылады.',fHello:'Сәлем! Атыңыз кім және немен көмектесейін?',
  online:'әдетте бір күн ішінде жауап беремін',typing:'жазып жатыр…',
  doH:'Не істеймін',expH:'Мұны қайда үйрендім',big:'2,5+',
  cap:'жыл B-APPS-та, банктер күн сайын құжаттары мен процестерін жүргізетін жүйелерде',
@@ -71,7 +71,7 @@ kk:{name:'Мұхамедали',nav1:'Не істеймін',nav2:'Жобала�
 en:{name:'Mukhamedali',nav1:'What I do',nav2:'Projects',nav3:'Contact',
  h1:'I build websites and bots for businesses in Kazakhstan',
  lead:"I'm a fullstack developer from Semey. By day I build systems for banks. For small businesses I make things that bring in leads and save time.",
- night:'Semey falls asleep. Your bot keeps taking orders.',mf:'A website that just sits on the internet does nothing for you. I make sure it brings in clients, answers them even at night and saves your time.',cta:'Tell me about your task',meta:"Ask me something in the chat. I'll keep it short, like a real conversation.",where:'Semey, Kazakhstan · taking orders',doLead:'Pick a service to see a live example. Everything is clickable.',fHello:'Hi! What is your name and how can I help?',
+ night:'Semey falls asleep. Your bot keeps taking orders.',mf:'A website that just sits on the internet does nothing for you. I make sure it brings in clients, answers them even at night and saves your time.',faqH:'Ask me yourself',cta:'Tell me about your task',meta:"Ask me something in the chat. I'll keep it short, like a real conversation.",where:'Semey, Kazakhstan · taking orders',doLead:'Click a service to open a live example.',fHello:'Hi! What is your name and how can I help?',
  online:'usually replies within a day',typing:'typing…',
  doH:'What I do',expH:'Where I learned this',big:'2.5+',
  cap:'years at B-APPS, on systems banks use every day to run their documents and processes',
@@ -105,7 +105,7 @@ en:{name:'Mukhamedali',nav1:'What I do',nav2:'Projects',nav3:'Contact',
 
 const pics={
  hub:'<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice"><rect width="320" height="200" fill="#17222a"/><rect x="34" y="30" width="252" height="150" rx="12" fill="#22313b"/><rect x="34" y="30" width="252" height="22" rx="12" fill="#2d404c"/><circle cx="50" cy="41" r="4" fill="#ffcc33"/><rect x="50" y="68" width="70" height="96" rx="8" fill="#0f4c5c"/><rect x="132" y="68" width="138" height="12" rx="6" fill="#ffcc33"/><rect x="132" y="90" width="110" height="8" rx="4" fill="#7c9aa3"/><rect x="132" y="106" width="124" height="8" rx="4" fill="#7c9aa3"/><rect x="132" y="130" width="138" height="34" rx="10" fill="#d9ecef"/><rect x="144" y="143" width="70" height="8" rx="4" fill="#17222a"/></svg>',
- taxi:'<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice"><rect width="320" height="200" fill="#ffcc33"/><path d="M-10 150 C70 120 120 170 200 140 S300 110 330 130" stroke="#fff3c4" stroke-width="16" fill="none"/><rect x="118" y="16" width="84" height="170" rx="16" fill="#17222a"/><rect x="125" y="30" width="70" height="132" rx="8" fill="#d9ecef"/><path d="M138 140 C150 110 172 118 182 70" stroke="#0f4c5c" stroke-width="4" fill="none" stroke-dasharray="6 5"/><circle cx="138" cy="140" r="6" fill="#17222a"/><path d="M182 52 a10 10 0 0 1 10 10 c0 9 -10 18 -10 18 s-10 -9 -10 -18 a10 10 0 0 1 10 -10z" fill="#ffcc33" stroke="#17222a" stroke-width="3"/></svg>',
+ taxi:'<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice"><rect width="320" height="200" fill="#123540"/><path d="M-10 150 C70 120 120 170 200 140 S300 110 330 130" stroke="#1d4d5a" stroke-width="16" fill="none"/><rect x="118" y="16" width="84" height="170" rx="16" fill="#17222a"/><rect x="125" y="30" width="70" height="132" rx="8" fill="#d9ecef"/><path d="M138 140 C150 110 172 118 182 70" stroke="#0f4c5c" stroke-width="4" fill="none" stroke-dasharray="6 5"/><circle cx="138" cy="140" r="6" fill="#17222a"/><path d="M182 52 a10 10 0 0 1 10 10 c0 9 -10 18 -10 18 s-10 -9 -10 -18 a10 10 0 0 1 10 -10z" fill="#ffcc33" stroke="#17222a" stroke-width="3"/></svg>',
  map:'<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice"><rect width="320" height="200" fill="#d9ecef"/><g stroke="#fff" stroke-width="7"><path d="M0 40h320M0 160h320M80 0v200M240 0v200M0 100h120"/></g><path d="M-10 80 C80 70 130 140 220 116 C270 104 300 130 330 124" stroke="#0f4c5c" stroke-width="26" fill="none" opacity=".85"/><path d="M150 46 a14 14 0 0 1 28 0 c0 13 -14 26 -14 26 s-14 -13 -14 -26z" fill="#17222a"/><circle cx="164" cy="46" r="5" fill="#ffcc33"/><circle cx="262" cy="150" r="8" fill="#ffcc33" stroke="#17222a" stroke-width="3"/><circle cx="66" cy="140" r="8" fill="#ffcc33" stroke="#17222a" stroke-width="3"/></svg>'
 };
 
@@ -181,11 +181,10 @@ function demo(){
   if(k==='integ')h=`<div class="dbody"><div class="nodes"><div class="node">${esc(x.a)}<small>${esc(x.as)}</small></div><div class="pipe" id="dPipe"><b></b><b></b><b></b></div><div class="node">${esc(x.b)}<small>${esc(x.bs)}</small></div></div><button class="dbtn" id="dSync">${esc(x.btn)}</button><div class="log" id="dLog"><div>${esc(x.idle)}</div></div></div>`;
   $('win').innerHTML=bar(x.url)+h;
   $('dcap').innerHTML=`<b>${esc(x.cap)}</b> ${esc(d.mark)}`;
-  for(const b of $('tabs').children)b.setAttribute('aria-selected',b.dataset.k===cur);
 }
 let dt=0;
-$('win').addEventListener('click',e=>{
-  const b=e.target.closest('button');if(!b)return;const x=D[L][cur];clearTimeout(dt);
+document.addEventListener('click',e=>{
+  if(!e.target.closest('#win'))return;const b=e.target.closest('button');if(!b)return;const x=D[L][cur];clearTimeout(dt);
   if(b.id==='dSend'){$('win').querySelector('.toast')?.remove();$('win').insertAdjacentHTML('beforeend',`<div class="toast"><i>✈</i><div><small>Telegram · ${esc(x.tt)}</small>${esc($('dName').value)}: ${esc($('dWhat').value)}</div></div>`);}
   if(b.dataset.t){const c=$('dChat');$('dTimes').remove();c.insertAdjacentHTML('beforeend',tgMsg(b.dataset.t,'q'));dt=setTimeout(()=>{c.insertAdjacentHTML('beforeend',tgMsg(x.ok.replace('{t}',b.dataset.t),'a')+`<div class="row2"><button class="dbtn alt" id="dAgain">${esc(x.again)}</button></div>`)},calm?0:600)}
   if(b.id==='dAgain')demo();
@@ -195,14 +194,15 @@ $('win').addEventListener('click',e=>{
     const step=()=>{if(i<x.log.length){lg.insertAdjacentHTML('beforeend',`<div>${esc(x.log[i])} · <b>${esc(x.ok)}</b></div>`);i++;dt=setTimeout(step,calm?0:700)}else{p.classList.remove('go');b.disabled=false}};dt=setTimeout(step,calm?0:500)}
 });
 function tabs(t){
-  $('tabs').innerHTML=SV.map((k,i)=>`<button type="button" role="tab" id="tab-${k}" data-k="${k}" aria-selected="${k===cur}"><i>${ICO[k]}</i><b>${esc(t.do[i][0])}</b><span>${esc(t.do[i][2])}</span></button>`).join('');
+  $('tabs').innerHTML=SV.map((k,i)=>`<div class="srow${k===cur?' on':''}"><button type="button" class="shead" id="tab-${k}" data-k="${k}" aria-expanded="${k===cur}"><span class="sname">${esc(t.do[i][0])}</span><span class="sstack">${esc(t.do[i][2])}</span></button>${k===cur?`<div class="spanel"><p class="sdesc">${esc(t.do[i][1])}</p><div><div class="win" id="win"></div><p class="dcap" id="dcap"></p></div></div>`:''}</div>`).join('');
 }
-$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.k;clearTimeout(dt);demo();if(innerWidth<900)$('win').scrollIntoView({block:'nearest',behavior:calm?'auto':'smooth'})});
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('.shead');if(!b)return;cur=b.dataset.k;clearTimeout(dt);tabs(T[L]);demo();b.focus;$('tab-'+cur).focus({preventScroll:true});$('tab-'+cur).scrollIntoView({block:'nearest',behavior:calm?'auto':'smooth'})});
 
 /* Сцена в первом экране: Иртыш и мост, рисуется кодом */
 {
   const ns='http://www.w3.org/2000/svg',el=(t,a)=>{const n=document.createElementNS(ns,t);for(const k in a)n.setAttribute(k,a[k]);return n};
   let seed=7;const rnd=()=>(seed=(seed*9301+49297)%233280)/233280;
+  const sc=$('scene'),fit=()=>sc.setAttribute('preserveAspectRatio',innerWidth<700?'xMaxYMax slice':'xMidYMax slice');fit();addEventListener('resize',fit);
   const st=$('stars');for(let i=0;i<70;i++)st.appendChild(el('circle',{cx:rnd()*1440,cy:260+rnd()*300,r:rnd()*1.6+.4,opacity:.4+rnd()*.6}));
   const city=$('city');let x=40;
   while(x<420){const w=18+rnd()*34,h=20+rnd()*60;city.appendChild(el('rect',{x,y:640-h,width:w,height:h+16}));
@@ -223,10 +223,10 @@ $('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)
 {
   const root=document.documentElement,reduce=calm;
   if(!reduce){root.classList.add('fx');
-    const mq=matchMedia('(min-width:861px) and (min-height:560px)');
+    const mq=matchMedia('(min-height:480px)');
     const setPin=()=>root.classList.toggle('pinned',mq.matches);setPin();mq.addEventListener('change',setPin);
     const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),mix=(a,b,t)=>'#'+hex(a).map((v,i)=>Math.round(v+(hex(b)[i]-v)*t).toString(16).padStart(2,'0')).join('');
-    const DAY={sky1:'#1a6e82',sky2:'#5fb0bd',sky3:'#ffd27a',hill1:'#3f8c95',hill2:'#21606c',land:'#0c3a45',wat1:'#2b7685',wat2:'#0d4553'};
+    const DAY={sky1:'#0b3a47',sky2:'#3c8794',sky3:'#f2b450',hill1:'#3f8c95',hill2:'#21606c',land:'#0c3a45',wat1:'#2b7685',wat2:'#0d4553'};
     const NIGHT={sky1:'#04141a',sky2:'#0a2a35',sky3:'#1d4a57',hill1:'#0e3540',hill2:'#0a2a33',land:'#051820',wat1:'#0a2c37',wat2:'#041319'};
     const cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),sm=(p,a,b)=>{const t=cl((p-a)/(b-a));return t*t*(3-2*t)};
     const hero=$('hero'),pin=$('pin'),grid=hero.querySelector('.hgrid');
@@ -306,13 +306,13 @@ form.addEventListener('submit',async e=>{
     window.open(TG,'_blank','noopener');
     fstat.className='status ok';fstat.textContent=t.fCopied;return;
   }
-  btn.disabled=true;btn.textContent=t.fSending;fstat.className='status';fstat.textContent='';
+  const lbl=btn.querySelector('span')||btn;btn.disabled=true;lbl.textContent=t.fSending;fstat.className='status';fstat.textContent='';
   try{
     const r=await fetch(ep,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({name:d.name,contact:d.contact,message:d.message,lang:L,page:location.href})});
     if(!r.ok)throw new Error(r.status);
     form.reset();fstat.className='status ok';fstat.textContent=t.fOk;
   }catch(_){fstat.className='status err';fstat.textContent=t.fErr}
-  finally{btn.disabled=false;btn.textContent=t.fSend}
+  finally{btn.disabled=false;lbl.textContent=t.fSend}
 });
 
 let saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
