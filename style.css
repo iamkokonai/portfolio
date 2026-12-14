@@ -179,3 +179,14 @@ section{padding:clamp(64px,9vw,120px) 0 0}
   .js .rv{opacity:1;transform:none;transition:none}
   .m,.kb{animation:none}
 }
+
+/* Страницы под поиск */
+.seo .hero{padding-bottom:clamp(40px,6vw,80px)}
+.seo .hero h1{max-width:20ch}
+.seo .eyebrow a{color:inherit}
+.seo .cards{grid-template-columns:repeat(3,1fr)}
+@media (max-width:960px){.seo .cards{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.seo .cards{grid-template-columns:1fr}}
+.final .rel{margin-top:28px}
+.final .rel .btn{height:44px;font-size:15px;font-weight:500}
+.foot a{color:inherit}
