@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://iamkokonai.github.io/portfolio/sitemap.xml
+Sitemap: https://kokonaihub.com/sitemap.xml

@@ -146,14 +146,14 @@ const pics={
  hub:'<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice"><rect width="320" height="200" fill="#0f2a35"/><rect x="34" y="30" width="252" height="150" rx="12" fill="#17323f"/><rect x="34" y="30" width="252" height="22" rx="12" fill="#22414f"/><circle cx="50" cy="41" r="4" fill="#ffcc33"/><rect x="50" y="68" width="70" height="96" rx="8" fill="#a855f7" opacity=".5"/><rect x="132" y="68" width="138" height="12" rx="6" fill="#ffcc33"/><rect x="132" y="90" width="110" height="8" rx="4" fill="#7c9aa3"/><rect x="132" y="106" width="124" height="8" rx="4" fill="#7c9aa3"/></svg>'
 };
 const P=[
+ {img:'img/projects/saldo.webp',site:'https://saldo.kokonaihub.com',code:'https://github.com/iamkokonai/saldo',
+  ru:['Сальдо — кабинет бухгалтера','Веб-сервис для бухгалтеров Казахстана. Сам рассчитывает сроки сдачи отчётов и уплаты налогов по каждому клиенту, собирает документы от клиентов по ссылке, считает налог по форме 910. Сейчас идёт бесплатная бета.','Next.js, TypeScript, Turso'],
+  kk:['Сальдо — бухгалтер кабинеті','Қазақстан бухгалтерлеріне арналған веб-сервис. Әр клиент бойынша есеп тапсыру мен салық төлеу мерзімдерін өзі есептейді, клиенттерден құжаттарды сілтеме арқылы жинайды, 910 нысаны бойынша салықты есептейді. Қазір тегін бета жүріп жатыр.','Next.js, TypeScript, Turso'],
+  en:['Saldo — an accountant’s workspace','A web service for accountants in Kazakhstan. It works out filing and tax payment deadlines for every client, collects documents from clients through a link and calculates tax on form 910. Free beta is open now.','Next.js, TypeScript, Turso']},
  {pic:'taxi',img:'',site:'',code:'',
   ru:['Жол такси','Приложение такси по мотивам больших сервисов: заказ, карта, маршрут. Делаю, чтобы освоить мобильную разработку.','Android, карты'],
   kk:['Жол такси','Ірі сервистер үлгісіндегі такси қосымшасы: тапсырыс, карта, маршрут. Мобильді әзірлеуді меңгеру үшін жасап жүрмін.','Android, карталар'],
-  en:['Zhol Taxi','A taxi app inspired by the big services: ordering, map, route. I’m building it to learn mobile development.','Android, maps']},
- {draft:true,pic:'hub',img:'',site:'https://kokonaihub.com',code:'',
-  ru:['kokonaihub.com','ЗАПОЛНИТЬ: что это, для кого и какой результат.','ЗАПОЛНИТЬ: стек'],
-  kk:['kokonaihub.com','ТОЛТЫРУ','ТОЛТЫРУ'],
-  en:['kokonaihub.com','TO FILL','TO FILL']}
+  en:['Zhol Taxi','A taxi app inspired by the big services: ordering, map, route. I’m building it to learn mobile development.','Android, maps']}
 ];
 const showDrafts=new URLSearchParams(location.search).has('draft');
 

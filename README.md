@@ -35,7 +35,7 @@ python3 -m http.server 8000
 
 ## SEO
 
-Адрес сайта `https://iamkokonai.github.io/portfolio/` прописан в `index.html` (canonical, Open Graph, JSON-LD), `robots.txt` и `sitemap.xml`. При переезде на свой домен замените его везде.
+Адрес сайта `https://kokonaihub.com/` (свой домен, файл CNAME) прописан в `index.html` (canonical, Open Graph, JSON-LD), `robots.txt` и `sitemap.xml`. При смене домена замените его везде и в файле CNAME.
 
 ## Цены, отзывы, проекты
 
