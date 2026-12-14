@@ -6,7 +6,7 @@ const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 
 const WA='77077922930';
 
-/* Цены и сроки. Меняйте здесь: [цена, срок] для ru / kk / en ниже берутся отсюда. */
+/* Сроки по услугам. Цены на сайте не указываются: «Цена по задаче». */
 const PRICE={
   bot:{from:60000,ru:'3–7 дней',kk:'3–7 күн',en:'3–7 days'},
   botPay:{from:150000,ru:'2–3 недели',kk:'2–3 апта',en:'2–3 weeks'},
@@ -21,7 +21,7 @@ const money=(n,l)=>n.toLocaleString(l==='en'?'en-US':'ru-RU').replace(/,/g,l==='
 const REVIEWS=[];
 
 const T={
-ru:{name:'Мухамедали',role:'сайты и боты для бизнеса',nav1:'Услуги',nav2:'Работы',nav3:'Цены',nav4:'Вопросы',waShort:'WhatsApp',
+ru:{name:'Мухамедали',role:'сайты и боты для бизнеса',nav1:'Услуги',nav2:'Работы',nav3:'Сроки',nav4:'Вопросы',waShort:'WhatsApp',
  title:'Telegram-боты и сайты для бизнеса в Казахстане — Мухамедали, Семей',
  eyebrow:'Семей · работаю по всему Казахстану онлайн',
  h1:'Боты и сайты, которые принимают заказы, пока вы заняты делом',
@@ -34,7 +34,7 @@ ru:{name:'Мухамедали',role:'сайты и боты для бизнес
  typing:'печатает…',
  painH:'Знакомо?',
  pains:[['Заявки теряются в директе','Клиент написал вечером, вы ответили утром, а он уже купил у соседа.'],['Администратор отвечает на одно и то же','«Сколько стоит?», «Есть доставка?», «Вы работаете в воскресенье?» по сто раз в день.'],['Реклама есть, продаж нет','Трафик приходит на Instagram-страницу, где непонятно, что делать дальше.']],
- svcH:'Что я делаю',svcP:'Каждая услуга под понятный результат. Цена «от» честная, точную назову после короткого разговора.',
+ svcH:'Что я делаю',svcP:'Каждая услуга под понятный результат. Стоимость считаю под вашу задачу и называю до начала работы.',pTxt:'Цена по задаче',
  from:'от',time:'срок',ask:'Обсудить',
  svc:[{k:'bot',tag:'Telegram',h:'Бот, который принимает заказы',p:'Клиент сам выбирает товар или время, бот считает сумму и присылает заказ вам.',li:['Каталог, корзина, запись на время','Уведомления вам и напоминания клиентам','Рассылки по базе клиентов']},
   {k:'site',tag:'Сайт',h:'Лендинг под рекламу',p:'Одна страница, которая объясняет, почему вы, и приводит человека к заявке.',li:['Тексты и структура под вашу нишу','Заявки сразу в Telegram или WhatsApp','Быстро открывается с телефона']},
@@ -45,22 +45,22 @@ ru:{name:'Мухамедали',role:'сайты и боты для бизнес
  c1li:[['ИИ-ассистент','с ролями, правами доступа и библиотекой промптов'],['Контроль сроков (SLA)','в рабочих минутах по производственному календарю'],['Интеграции с 1С и Казпочтой','данные ходят сами, статус виден в интерфейсе'],['Электронная подпись','проверка ЭЦП, срока действия и права подписи']],
  pet:'Свой проект',openSite:'Открыть сайт',openCode:'Код на GitHub',allGh:'Все проекты на GitHub →',
  revH:'Отзывы',
- priceH:'Цены и сроки',priceP:'Цена фиксируется до начала работы и потом не растёт.',
+ priceH:'Сроки',priceP:'Цена зависит от задачи, поэтому считаю её индивидуально. Вот сколько обычно занимает работа.',
  prices:[['bot','Telegram-бот','заказы, запись, рассылки'],['botPay','Бот с оплатой и админкой','оплата, панель для сотрудников'],['site','Лендинг под рекламу','тексты, дизайн, заявки в мессенджер'],['ai','ИИ-ассистент','ответы по вашему прайсу 24/7'],['app','CRM или личный кабинет','под ваши процессы']],
  pnote:'Домен и хостинг оплачиваются отдельно, обычно это до 15 000 ₸ в год.',
  howH:'Как работаем',
  steps:[['Вы пишете','В WhatsApp, своими словами. Техзадание не нужно.'],['Смета за день','Что входит, сколько стоит и к какому числу будет готово.'],['Делаю и показываю','Раз в несколько дней показываю результат, можно поправить курс.'],['Запуск и поддержка','Выкладываю, подключаю домен, учу пользоваться. Остаюсь на связи.']],
  faqH:'Частые вопросы',
- faq:[['Сколько стоит и от чего зависит цена?','Цены «от» указаны выше. Итог зависит от количества экранов, интеграций и того, нужна ли оплата внутри бота. Точную сумму называю до начала работы, и она потом не меняется.'],
-  ['Как проходит оплата?','Обычно 50% перед стартом и 50% после запуска. Для крупных проектов делим оплату на этапы.'],
-  ['Что если бот сломается после запуска?','Первый месяц исправляю ошибки бесплатно. Дальше можно договориться о поддержке или обращаться по разовым задачам.'],
-  ['Кому принадлежит код и доступы?','Вам. После оплаты передаю код, доступы к серверу, домену и боту.'],
+ faq:[['Сколько стоит?','Цена не фиксированная: зависит от количества экранов, интеграций и того, нужна ли оплата внутри бота. Напишите пару слов о задаче, и в тот же день я назову стоимость и сроки.'],
+  ['Как проходит оплата?','Условия оплаты обсуждаем вместе со сметой. Крупные проекты можно оплачивать по этапам.'],
+  ['Что если бот сломается после запуска?','Я остаюсь на связи и помогаю. О поддержке договариваемся заранее, чтобы вы знали, к кому обращаться.'],
+  ['Как с вами связаться?','Удобнее всего в WhatsApp или Telegram. Кнопки есть на каждом экране.'],
   ['Работаете только с Семеем?','Нет, со всем Казахстаном. Всё обсуждаем в WhatsApp или по видеосвязи.'],
   ['Нужно ли техзадание?','Нет. Опишите задачу своими словами, остальные вопросы задам сам.']],
  finH:'Расскажите задачу. В тот же день отвечу с ценой и сроками',finP:'Пары предложений своими словами достаточно.',
  foot:'Мухамедали Кайрашов · Семей, 2026'},
 
-kk:{name:'Мұхамедали',role:'бизнеске сайттар мен боттар',nav1:'Қызметтер',nav2:'Жұмыстар',nav3:'Бағалар',nav4:'Сұрақтар',waShort:'WhatsApp',
+kk:{name:'Мұхамедали',role:'бизнеске сайттар мен боттар',nav1:'Қызметтер',nav2:'Жұмыстар',nav3:'Мерзімдер',nav4:'Сұрақтар',waShort:'WhatsApp',
  title:'Бизнеске Telegram-боттар мен сайттар — Мұхамедали, Семей',
  eyebrow:'Семей · бүкіл Қазақстанмен онлайн жұмыс істеймін',
  h1:'Сіз ісіңізбен айналысқанда тапсырыс қабылдайтын боттар мен сайттар',
@@ -73,7 +73,7 @@ kk:{name:'Мұхамедали',role:'бизнеске сайттар мен б�
  typing:'жазып жатыр…',
  painH:'Таныс па?',
  pains:[['Өтінімдер директте жоғалады','Клиент кешке жазды, сіз таңертең жауап бердіңіз, ал ол көршіден сатып алып қойған.'],['Әкімші бір сұраққа жауап береді','«Қанша тұрады?», «Жеткізу бар ма?», «Жексенбіде жұмыс істейсіз бе?» күніне жүз рет.'],['Жарнама бар, сату жоқ','Трафик Instagram-беттке келеді, бірақ ары қарай не істеу керегі түсініксіз.']],
- svcH:'Не істеймін',svcP:'Әр қызмет нақты нәтижеге арналған. «Бастап» бағасы шынайы, нақтысын қысқа әңгімеден кейін айтамын.',
+ svcH:'Не істеймін',svcP:'Әр қызмет нақты нәтижеге арналған. Құнын тапсырмаңызға қарай есептеп, жұмыс басталғанға дейін айтамын.',pTxt:'Баға тапсырмаға қарай',
  from:'бастап',time:'мерзім',ask:'Талқылау',
  svc:[{k:'bot',tag:'Telegram',h:'Тапсырыс қабылдайтын бот',p:'Клиент тауарды не уақытты өзі таңдайды, бот соманы есептеп, тапсырысты сізге жібереді.',li:['Каталог, себет, уақытқа жазылу','Сізге хабарлама, клиентке еске салу','Клиенттер базасына хабарлама тарату']},
   {k:'site',tag:'Сайт',h:'Жарнамаға арналған лендинг',p:'Неге сіз екеніңізді түсіндіріп, адамды өтінімге жеткізетін бір бет.',li:['Сіздің салаңызға мәтін мен құрылым','Өтінімдер бірден Telegram не WhatsApp-қа','Телефоннан тез ашылады']},
@@ -84,22 +84,22 @@ kk:{name:'Мұхамедали',role:'бизнеске сайттар мен б�
  c1li:[['ЖИ-ассистент','рөлдер, қолжетімділік құқықтары және промпт кітапханасымен'],['Мерзімді бақылау (SLA)','өндірістік күнтізбе бойынша жұмыс минуттарымен'],['1С және Қазпоштамен интеграция','деректер өздігінен жүреді'],['Электрондық қолтаңба','ЭЦҚ, мерзімі мен қол қою құқығын тексеру']],
  pet:'Өз жобам',openSite:'Сайтты ашу',openCode:'GitHub-тағы код',allGh:'GitHub-тағы барлық жобалар →',
  revH:'Пікірлер',
- priceH:'Бағалар мен мерзімдер',priceP:'Баға жұмыс басталғанға дейін бекітіледі және кейін өспейді.',
+ priceH:'Мерзімдер',priceP:'Баға тапсырмаға байланысты, сондықтан жеке есептеймін. Жұмыс әдетте осынша уақыт алады.',
  prices:[['bot','Telegram-бот','тапсырыс, жазылу, тарату'],['botPay','Төлемі мен әкімшілігі бар бот','төлем, қызметкерлер панелі'],['site','Жарнамаға лендинг','мәтін, дизайн, өтінім мессенджерге'],['ai','ЖИ-ассистент','прайсыңыз бойынша 24/7 жауап'],['app','CRM не жеке кабинет','сіздің процестеріңізге']],
  pnote:'Домен мен хостинг бөлек төленеді, әдетте жылына 15 000 ₸-ге дейін.',
  howH:'Қалай жұмыс істейміз',
  steps:[['Сіз жазасыз','WhatsApp-қа, өз сөзіңізбен. Техтапсырма керек емес.'],['Бір күнде смета','Не кіреді, қанша тұрады, қай күнге дайын болады.'],['Жасап, көрсетемін','Бірнеше күн сайын нәтижені көрсетемін.'],['Іске қосу мен қолдау','Серверге шығарамын, доменді қосамын, үйретемін. Байланыста қаламын.']],
  faqH:'Жиі қойылатын сұрақтар',
- faq:[['Қанша тұрады, баға неге байланысты?','«Бастап» бағалары жоғарыда. Қорытынды экран саны мен интеграцияларға, боттың ішінде төлем керек пе екеніне байланысты. Нақты соманы жұмыс басталғанға дейін айтамын.'],
-  ['Төлем қалай өтеді?','Әдетте 50% бастар алдында, 50% іске қосқаннан кейін. Үлкен жобада төлем кезеңдерге бөлінеді.'],
-  ['Іске қосқаннан кейін бот бұзылса?','Бірінші айда қателерді тегін түзетемін. Кейін қолдау туралы келісуге болады.'],
-  ['Код пен қолжетімділік кімге тиесілі?','Сізге. Төлемнен кейін кодты, сервер, домен және бот қолжетімділігін беремін.'],
+ faq:[['Қанша тұрады?','Баға тұрақты емес: экран саны мен интеграцияларға, боттың ішінде төлем керек пе екеніне байланысты. Тапсырманы жазыңыз, сол күні құны мен мерзімін айтамын.'],
+  ['Төлем қалай өтеді?','Төлем шарттарын сметамен бірге талқылаймыз. Үлкен жобаны кезеңдермен төлеуге болады.'],
+  ['Іске қосқаннан кейін бот бұзылса?','Байланыста қаламын және көмектесемін. Қолдау туралы алдын ала келісеміз.'],
+  ['Сізбен қалай байланысуға болады?','WhatsApp не Telegram арқылы. Батырмалар әр экранда бар.'],
   ['Тек Семеймен жұмыс істейсіз бе?','Жоқ, бүкіл Қазақстанмен. Бәрін WhatsApp-та не бейнебайланыста талқылаймыз.'],
   ['Техтапсырма керек пе?','Жоқ. Тапсырманы өз сөзіңізбен жазыңыз, қалған сұрақтарды өзім қоямын.']],
  finH:'Тапсырманы айтыңыз. Сол күні баға мен мерзіммен жауап беремін',finP:'Өз сөзіңізбен бірер сөйлем жеткілікті.',
  foot:'Мұхамедали Қайрашов · Семей, 2026'},
 
-en:{name:'Mukhamedali',role:'websites and bots for business',nav1:'Services',nav2:'Work',nav3:'Prices',nav4:'FAQ',waShort:'WhatsApp',
+en:{name:'Mukhamedali',role:'websites and bots for business',nav1:'Services',nav2:'Work',nav3:'Timelines',nav4:'FAQ',waShort:'WhatsApp',
  title:'Telegram bots and websites for business in Kazakhstan — Mukhamedali, Semey',
  eyebrow:'Semey · working with all of Kazakhstan online',
  h1:'Bots and websites that take orders while you run your business',
@@ -112,7 +112,7 @@ en:{name:'Mukhamedali',role:'websites and bots for business',nav1:'Services',nav
  typing:'typing…',
  painH:'Sound familiar?',
  pains:[['Requests get lost in DMs','A client wrote in the evening, you replied in the morning, and they already bought elsewhere.'],['Your admin answers the same questions','“How much?”, “Do you deliver?”, “Open on Sunday?” a hundred times a day.'],['Ads bring traffic, not sales','Visitors land on an Instagram page and don’t know what to do next.']],
- svcH:'What I do',svcP:'Each service is built for a clear result. The “from” price is honest; I’ll give the exact one after a short chat.',
+ svcH:'What I do',svcP:'Each service is built for a clear result. I price each project individually and name the cost before work starts.',pTxt:'Price on request',
  from:'from',time:'time',ask:'Discuss',
  svc:[{k:'bot',tag:'Telegram',h:'A bot that takes orders',p:'Clients pick a product or a time, the bot adds up the total and sends the order to you.',li:['Catalog, cart, booking','Alerts for you, reminders for clients','Broadcasts to your client base']},
   {k:'site',tag:'Website',h:'A landing page for ads',p:'One page that explains why you and leads the visitor to a request.',li:['Copy and structure for your niche','Requests go straight to Telegram or WhatsApp','Loads fast on phones']},
@@ -123,16 +123,16 @@ en:{name:'Mukhamedali',role:'websites and bots for business',nav1:'Services',nav
  c1li:[['AI assistant','with roles, access rights and a prompt library'],['Deadline control (SLA)','in working minutes by the business calendar'],['1C and Kazpost integrations','data flows on its own, status visible in the UI'],['Digital signatures','checks the certificate, its validity and signing rights']],
  pet:'Own project',openSite:'Open site',openCode:'Code on GitHub',allGh:'All projects on GitHub →',
  revH:'Reviews',
- priceH:'Prices and timelines',priceP:'The price is fixed before work starts and doesn’t grow later.',
+ priceH:'Timelines',priceP:'The price depends on the task, so I quote each project individually. Here is how long the work usually takes.',
  prices:[['bot','Telegram bot','orders, booking, broadcasts'],['botPay','Bot with payments and admin','payments, staff panel'],['site','Ad landing page','copy, design, requests to messenger'],['ai','AI assistant','24/7 answers from your price list'],['app','CRM or client portal','built around your processes']],
  pnote:'Domain and hosting are paid separately, usually up to 15,000 ₸ a year.',
  howH:'How we work',
  steps:[['You write','On WhatsApp, in your own words. No spec needed.'],['Quote in a day','What’s included, the price and the delivery date.'],['I build and show','Every few days I show progress so you can steer.'],['Launch and support','I deploy, connect the domain and show you how to use it. I stay in touch.']],
  faqH:'FAQ',
- faq:[['How much does it cost?','“From” prices are above. The total depends on screens, integrations and whether the bot takes payments. I name the exact price before starting and it doesn’t change.'],
-  ['How does payment work?','Usually 50% before starting and 50% after launch. Big projects are paid in stages.'],
-  ['What if the bot breaks after launch?','I fix bugs for free during the first month. After that we can agree on support or one-off tasks.'],
-  ['Who owns the code and accounts?','You do. After payment I hand over the code and access to the server, domain and bot.'],
+ faq:[['How much does it cost?','Prices aren’t fixed: they depend on screens, integrations and whether the bot takes payments. Tell me about the task and I’ll give you a price and a deadline the same day.'],
+  ['How does payment work?','We agree on payment terms together with the quote. Big projects can be paid in stages.'],
+  ['What if the bot breaks after launch?','I stay in touch and help. We agree on support in advance so you know who to contact.'],
+  ['How do I contact you?','WhatsApp or Telegram is easiest. The buttons are on every screen.'],
   ['Do you only work in Semey?','No, all of Kazakhstan. We talk on WhatsApp or video calls.'],
   ['Do I need a spec?','No. Describe the task in your own words and I’ll ask the rest.']],
  finH:'Tell me about your task. I’ll reply the same day with a price and a deadline',finP:'A couple of sentences in your own words is enough.',
@@ -223,13 +223,13 @@ function render(lang){
   const waFor=h=>`https://wa.me/${WA}?text=${encodeURIComponent(t.waText+' '+h)}`;
   $('facts').innerHTML=t.facts.map(f=>`<li><b>${esc(f[0])}</b><span>${esc(f[1])}</span></li>`).join('');
   $('pains').innerHTML=t.pains.map(p=>`<li><b>${esc(p[0])}</b><span>${esc(p[1])}</span></li>`).join('');
-  $('svc').innerHTML=t.svc.map(s=>{const pr=PRICE[s.k];return `<article class="card rv"><span class="tag">${esc(s.tag)}</span><h3>${esc(s.h)}</h3><p>${esc(s.p)}</p><ul>${s.li.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="cf"><span class="price">${L==='kk'?esc(money(pr.from,L)+' '+t.from):esc(t.from+' '+money(pr.from,L))}<small>${esc(t.time+': '+pr[L])}</small></span><a href="${waFor(s.h)}" target="_blank" rel="noopener">${esc(t.ask)} →</a></div></article>`}).join('');
+  $('svc').innerHTML=t.svc.map(s=>{const pr=PRICE[s.k];return `<article class="card rv"><span class="tag">${esc(s.tag)}</span><h3>${esc(s.h)}</h3><p>${esc(s.p)}</p><ul>${s.li.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="cf"><span class="price">${esc(t.pTxt)}<small>${esc(t.time+': '+pr[L])}</small></span><a href="${waFor(s.h)}" target="_blank" rel="noopener">${esc(t.ask)} →</a></div></article>`}).join('');
   const pr=P.filter(p=>showDrafts||!p.draft);
   $('caseList').innerHTML=`<article class="case rv"><div class="pic"><div class="bigN">${L==='en'?'2.5+':'2,5+'}</div><small>${esc(t.c1n)}</small></div><div><span class="kind">${esc(t.c1k)}</span><h3>${esc(t.c1h)}</h3><p>${esc(t.c1p)}</p><ul>${t.c1li.map(x=>`<li><b>${esc(x[0])}</b> — ${esc(x[1])}</li>`).join('')}</ul></div></article>`+
    pr.map(p=>{const x=p[L];return `<article class="case rv"><div class="pic full">${p.img?`<img src="${esc(p.img)}" alt="${esc(x[0])}" loading="lazy">`:pics[p.pic]}</div><div><span class="kind">${esc(t.pet)} · ${esc(x[2])}</span><h3>${esc(x[0])}</h3><p>${esc(x[1])}</p><div class="links">${p.site?`<a href="${esc(p.site)}" target="_blank" rel="noopener">${esc(t.openSite)} →</a>`:''}${p.code?`<a href="${esc(p.code)}" target="_blank" rel="noopener">${esc(t.openCode)} →</a>`:''}<a href="https://github.com/iamkokonai" target="_blank" rel="noopener">${esc(t.allGh)}</a></div></div></article>`}).join('');
   $('reviews').hidden=!REVIEWS.length;
   $('revList').innerHTML=REVIEWS.map(r=>`<figure class="rev rv"><q>${esc(r[L][0])}</q><small>${esc(r[L][1])}</small></figure>`).join('');
-  $('ptable').innerHTML=t.prices.map(p=>`<div class="prow rv"><b>${esc(p[1])}</b><span>${esc(p[2])} · ${esc(PRICE[p[0]][L])}</span><em>${L==='kk'?esc(money(PRICE[p[0]].from,L)+' '+t.from):esc(t.from+' '+money(PRICE[p[0]].from,L))}</em></div>`).join('')+`<p class="pnote">${esc(t.pnote)}</p>`;
+  $('ptable').innerHTML=t.prices.map(p=>`<div class="prow rv"><b>${esc(p[1])}</b><span>${esc(p[2])}</span><em>${esc(PRICE[p[0]][L])}</em></div>`).join('');
   $('steps').innerHTML=t.steps.map(s=>`<li class="rv"><b>${esc(s[0])}</b><span>${esc(s[1])}</span></li>`).join('');
   $('faqList').innerHTML=t.faq.map(f=>`<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('');
   try{localStorage.setItem('lang',L)}catch(e){}
