@@ -9,11 +9,11 @@ ru:{name:'Мухамедали',nav1:'Что делаю',nav2:'Проекты',n
  doH:'Что я делаю',expH:'Где я этому научился',big:'2,5+',
  cap:'года в B-APPS, на системах, через которые банки ежедневно проводят документы и процессы',
  intro:'Основная работа у меня DamuBPM, платформа бизнес-процессов для банков и финансовых компаний. Пишу и фронтенд, и бэкенд. На проекте ERAS веду команду младших разработчиков.',
- projH:'Пет-проект',howH:'Как будем работать',cH:'Расскажите, что нужно сделать',
+ projH:'Проекты',howH:'Как будем работать',cH:'Расскажите, что нужно сделать',
  cP:'Пары предложений о задаче уже хватит. Я отвечу в течение дня, задам вопросы и назову цену со сроками.',
  title:'Мухамедали — разработчик сайтов и Telegram-ботов в Семее',fName:'Как вас зовут',fContact:'Телефон или Telegram для ответа',fMsg:'Что нужно сделать',fSend:'Отправить заявку',fSending:'Отправляю…',fOk:'Спасибо! Заявка у меня, отвечу в течение дня.',fErr:'Не получилось отправить. Напишите мне в Telegram, ссылка рядом.',fFill:'Заполните все три поля, пожалуйста.',fCopied:'Текст заявки скопирован. Вставьте его в открывшийся чат Telegram.',fLead:'Заявка с сайта',
  note:'Telegram, WhatsApp и Threads пока заглушки.',foot:'Мухамедали Кайрашов, Семей, 2026',
- open:'Открыть kokonaihub.com',
+ projH1:'Пет-проект',openSite:'Открыть сайт',openCode:'Код на GitHub',draftMark:'черновик',
  do:[['Сайты и лендинги','Страница под рекламу в Threads или Instagram, сайт компании, каталог. Заявки с формы сразу приходят вам в Telegram.','от нескольких дней'],
   ['Telegram-боты','Запись клиентов, приём заказов, напоминания, ответы на частые вопросы. Можно с мини-приложением внутри Telegram.','бот или Mini App'],
   ['Веб-приложения','Личный кабинет, CRM, админка для учёта заказов. Подходит, если сейчас всё держится на Excel и одном сотруднике.','React, Angular, FastAPI'],
@@ -24,7 +24,6 @@ ru:{name:'Мухамедали',nav1:'Что делаю',nav2:'Проекты',n
   ['Интеграции с 1С и Казпочтой','Данные уходят и приходят сами, статус отправки виден в интерфейсе.'],
   ['Электронный архив','Дерево подразделений и дел, выгрузка в Word, автоархивация раз в год.'],
   ['Электронная подпись','Проверка ЭЦП при подписании: срок действия, отзыв сертификата, право подписи.']],
- proj:[['Жол такси','Тренировочный клон Яндекс Go: заказ, карта, маршрут. Делаю для себя, чтобы разобраться в мобильной разработке.','Android, карты']],
  steps:[['Вы пишете','Своими словами, без технического задания. Я переспрошу, если что-то непонятно.'],
   ['Договариваемся','Что входит, сколько стоит и к какому числу будет готово. Цена потом не растёт.'],
   ['Я делаю','Раз в несколько дней показываю, что получилось, и вы можете поправить курс.'],
@@ -43,11 +42,11 @@ kk:{name:'Мұхамедали',nav1:'Не істеймін',nav2:'Жобала�
  doH:'Не істеймін',expH:'Мұны қайда үйрендім',big:'2,5+',
  cap:'жыл B-APPS-та, банктер күн сайын құжаттары мен процестерін жүргізетін жүйелерде',
  intro:'Негізгі жұмысым DamuBPM: банктер мен қаржы компанияларына арналған бизнес-процестер платформасы. Фронтендті де, бэкендті де жазамын. ERAS жобасында кіші әзірлеушілер командасын басқарамын.',
- projH:'Жеке жоба',howH:'Қалай жұмыс істейміз',cH:'Не істеу керек екенін айтыңыз',
+ projH:'Жобалар',howH:'Қалай жұмыс істейміз',cH:'Не істеу керек екенін айтыңыз',
  cP:'Тапсырма туралы бір-екі сөйлем жеткілікті. Бір күн ішінде жауап беріп, сұрақтарымды қойып, баға мен мерзімді айтамын.',
  title:'Мұхамедали — Семейдегі сайт пен Telegram-бот әзірлеушісі',fName:'Атыңыз',fContact:'Жауап беру үшін телефон немесе Telegram',fMsg:'Не істеу керек',fSend:'Өтінім жіберу',fSending:'Жіберіп жатырмын…',fOk:'Рақмет! Өтініміңіз келді, бір күн ішінде жауап беремін.',fErr:'Жіберу мүмкін болмады. Telegram-ға жазыңыз, сілтеме қасында.',fFill:'Үш өрісті де толтырыңыз.',fCopied:'Өтінім мәтіні көшірілді. Ашылған Telegram чатына қойыңыз.',fLead:'Сайттан өтінім',
  note:'Telegram, WhatsApp және Threads сілтемелері әзірге уақытша.',foot:'Мұхамедали Қайрашов, Семей, 2026',
- open:'kokonaihub.com ашу',
+ projH1:'Жеке жоба',openSite:'Сайтты ашу',openCode:'GitHub-тағы код',draftMark:'жоба нұсқасы',
  do:[['Сайттар мен лендингтер','Threads не Instagram жарнамасына арналған бет, компания сайты, каталог. Формадағы өтінімдер бірден Telegram-ыңызға келеді.','бірнеше күннен'],
   ['Telegram-боттар','Клиенттерді жазу, тапсырыс қабылдау, еске салу, жиі қойылатын сұрақтарға жауап. Telegram ішіндегі мини-қосымшамен де жасауға болады.','бот немесе Mini App'],
   ['Веб-қосымшалар','Жеке кабинет, CRM, тапсырыстарды есепке алатын админка. Қазір бәрі Excel мен бір қызметкерге сүйеніп тұрса, сізге керек нәрсе осы.','React, Angular, FastAPI'],
@@ -58,7 +57,6 @@ kk:{name:'Мұхамедали',nav1:'Не істеймін',nav2:'Жобала�
   ['1С және Қазпоштамен интеграция','Деректер өздігінен жіберіліп, қабылданады, жіберу мәртебесі интерфейсте көрінеді.'],
   ['Электрондық мұрағат','Бөлімшелер мен істер ағашы, Word-қа жүктеу, жылына бір рет автоматты мұрағаттау.'],
   ['Электрондық қолтаңба','Қол қою кезінде ЭЦҚ-ны тексеру: мерзімі, сертификаттың кері қайтарылуы, қол қою құқығы.']],
- proj:[['Жол такси','Яндекс Go-ның жаттығу көшірмесі: тапсырыс, карта, маршрут. Мобильді әзірлеуді меңгеру үшін өзіме жасап жүрмін.','Android, карталар']],
  steps:[['Сіз жазасыз','Өз сөзіңізбен, техникалық тапсырмасыз. Түсініксіз жері болса, қайта сұраймын.'],
   ['Келісеміз','Не кіреді, қанша тұрады және қай күнге дайын болады. Баға кейін өспейді.'],
   ['Мен жасаймын','Бірнеше күн сайын не дайын болғанын көрсетемін, сіз бағытты түзете аласыз.'],
@@ -77,11 +75,11 @@ en:{name:'Mukhamedali',nav1:'What I do',nav2:'Projects',nav3:'Contact',
  doH:'What I do',expH:'Where I learned this',big:'2.5+',
  cap:'years at B-APPS, on systems banks use every day to run their documents and processes',
  intro:'My main work is DamuBPM, a business process platform for banks and financial companies. I write both the frontend and the backend. On the ERAS project I lead a team of junior developers.',
- projH:'Side project',howH:"How we'll work",cH:'Tell me what you need',
+ projH:'Projects',howH:"How we'll work",cH:'Tell me what you need',
  cP:"A couple of sentences about the task is enough. I'll reply within a day, ask a few questions and give you a price and a deadline.",
  title:'Mukhamedali — websites and Telegram bots, Semey',fName:'Your name',fContact:'Phone or Telegram for my reply',fMsg:'What do you need',fSend:'Send request',fSending:'Sending…',fOk:"Thanks! I've got your request and will reply within a day.",fErr:"Couldn't send it. Please message me on Telegram, the link is next to the form.",fFill:'Please fill in all three fields.',fCopied:'Your request is copied. Paste it into the Telegram chat that just opened.',fLead:'Request from the website',
  note:'Telegram, WhatsApp and Threads links are placeholders for now.',foot:'Mukhamedali Kairashov, Semey, 2026',
- open:'Open kokonaihub.com',
+ projH1:'Side project',openSite:'Open the site',openCode:'Code on GitHub',draftMark:'draft',
  do:[['Websites and landing pages','A page for your Threads or Instagram ads, a company site, a catalog. Form requests land straight in your Telegram.','from a few days'],
   ['Telegram bots','Client booking, order intake, reminders, answers to common questions. Can include a mini app inside Telegram.','bot or Mini App'],
   ['Web apps','Client portals, CRM, an admin panel for orders. Useful when everything currently runs on Excel and one employee.','React, Angular, FastAPI'],
@@ -92,7 +90,6 @@ en:{name:'Mukhamedali',nav1:'What I do',nav2:'Projects',nav3:'Contact',
   ['1C and Kazpost integrations','Data goes out and comes in on its own, and the sending status shows in the interface.'],
   ['Electronic archive','A tree of departments and case files, export to Word, automatic archiving once a year.'],
   ['E-signatures','Checks at signing time: certificate expiry, revocation and signing authority.']],
- proj:[['Zhol Taxi','A practice clone of Yandex Go: ordering, map, route. I build it for myself to learn mobile development.','Android, maps']],
  steps:[['You write to me',"In your own words, no technical spec needed. I'll ask if something is unclear."],
   ['We agree',"What's included, what it costs and when it'll be ready. The price doesn't grow later."],
   ['I build','Every few days I show you what is done, so you can steer.'],
@@ -110,7 +107,36 @@ const pics={
  taxi:'<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice"><rect width="320" height="200" fill="#ffcc33"/><path d="M-10 150 C70 120 120 170 200 140 S300 110 330 130" stroke="#fff3c4" stroke-width="16" fill="none"/><rect x="118" y="16" width="84" height="170" rx="16" fill="#17222a"/><rect x="125" y="30" width="70" height="132" rx="8" fill="#d9ecef"/><path d="M138 140 C150 110 172 118 182 70" stroke="#0f4c5c" stroke-width="4" fill="none" stroke-dasharray="6 5"/><circle cx="138" cy="140" r="6" fill="#17222a"/><path d="M182 52 a10 10 0 0 1 10 10 c0 9 -10 18 -10 18 s-10 -9 -10 -18 a10 10 0 0 1 10 -10z" fill="#ffcc33" stroke="#17222a" stroke-width="3"/></svg>',
  map:'<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice"><rect width="320" height="200" fill="#d9ecef"/><g stroke="#fff" stroke-width="7"><path d="M0 40h320M0 160h320M80 0v200M240 0v200M0 100h120"/></g><path d="M-10 80 C80 70 130 140 220 116 C270 104 300 130 330 124" stroke="#0f4c5c" stroke-width="26" fill="none" opacity=".85"/><path d="M150 46 a14 14 0 0 1 28 0 c0 13 -14 26 -14 26 s-14 -13 -14 -26z" fill="#17222a"/><circle cx="164" cy="46" r="5" fill="#ffcc33"/><circle cx="262" cy="150" r="8" fill="#ffcc33" stroke="#17222a" stroke-width="3"/><circle cx="66" cy="140" r="8" fill="#ffcc33" stroke="#17222a" stroke-width="3"/></svg>'
 };
-const pkeys=['taxi'],plinks=[''];
+
+/* Проекты. Чтобы добавить проект:
+   1. Скопируйте запись-черновик ниже и заполните тексты на трёх языках: [название, описание, стек].
+   2. Скриншот положите в папку img/projects/ (лучше 1600×1000, формат .webp или .jpg) и укажите путь в img.
+      Без скриншота показывается рисунок из pics по ключу pic.
+   3. site и code: ссылки на сайт и на код. Пустая строка = кнопка не показывается.
+   4. Уберите draft:true, чтобы проект появился на сайте.
+   Черновики видны только по адресу с ?draft в конце, например /portfolio/?draft */
+const P=[
+ {pic:'taxi',img:'',site:'',code:'',
+  ru:['Жол такси','Тренировочный клон Яндекс Go: заказ, карта, маршрут. Делаю для себя, чтобы разобраться в мобильной разработке.','Android, карты'],
+  kk:['Жол такси','Яндекс Go-ның жаттығу көшірмесі: тапсырыс, карта, маршрут. Мобильді әзірлеуді меңгеру үшін өзіме жасап жүрмін.','Android, карталар'],
+  en:['Zhol Taxi','A practice clone of Yandex Go: ordering, map, route. I build it for myself to learn mobile development.','Android, maps']},
+ {draft:true,pic:'hub',img:'',site:'https://kokonaihub.com',code:'',
+  ru:['kokonaihub.com','ЗАПОЛНИТЬ: что это за проект, для кого и какую задачу решает. Два предложения.','ЗАПОЛНИТЬ: стек'],
+  kk:['kokonaihub.com','ТОЛТЫРУ: жоба не туралы, кімге арналған, қандай мәселені шешеді.','ТОЛТЫРУ: стек'],
+  en:['kokonaihub.com','TO FILL: what the project is, who it is for and what problem it solves.','TO FILL: stack']},
+ {draft:true,pic:'map',img:'',site:'',code:'',
+  ru:['Название проекта','ЗАПОЛНИТЬ: проект для клиента или свой. Что сделали и какой результат получил заказчик.','ЗАПОЛНИТЬ: стек'],
+  kk:['Жоба атауы','ТОЛТЫРУ: клиентке не өзіңізге арналған жоба. Не жасалды, тапсырыс беруші қандай нәтиже алды.','ТОЛТЫРУ: стек'],
+  en:['Project name','TO FILL: client or own project. What was built and what result the client got.','TO FILL: stack']}
+];
+const showDrafts=new URLSearchParams(location.search).has('draft');
+const projects=()=>P.filter(p=>showDrafts||!p.draft);
+const projCard=(p,t)=>{
+  const [title,desc,stack]=p[L];
+  const pic=p.img?`<img src="${p.img}" alt="${title}" loading="lazy" width="1600" height="1000">`:pics[p.pic]||'';
+  const links=[p.site&&`<a class="go" href="${p.site}" target="_blank" rel="noopener">${t.openSite}</a>`,p.code&&`<a class="go" href="${p.code}" target="_blank" rel="noopener">${t.openCode}</a>`].filter(Boolean).join('');
+  return `<article class="p${p.draft?' draft':''}"><div class="pic">${pic}</div><div>${p.draft?`<span class="tag">${t.draftMark}</span>`:''}<h3>${title}</h3><p>${desc}</p><div class="stack">${stack}</div>${links?`<div class="golinks">${links}</div>`:''}</div></article>`;
+};
 
 const msgs=$('msgs'),chips=$('chips');
 const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -125,7 +151,9 @@ function render(lang){
   for(const b of document.querySelectorAll('#lang button'))b.setAttribute('aria-pressed',b.dataset.l===L);
   $('doList').innerHTML=t.do.map(d=>`<div class="row"><h3>${d[0]}</h3><p>${d[1]}</p><span>${d[2]}</span></div>`).join('');
   $('expList').innerHTML=t.exp.map(e=>`<li><b>${e[0]}</b><span>${e[1]}</span></li>`).join('');
-  $('projList').innerHTML=t.proj.map((p,i)=>`<article class="p"><div class="pic">${pics[pkeys[i]]}</div><div><h3>${p[0]}</h3><p>${p[1]}</p><div class="stack">${p[2]}</div>${plinks[i]?`<a class="go" href="${plinks[i]}">${t.open}</a>`:''}</div></article>`).join('');
+  const pr=projects();
+  $('projH').textContent=pr.length>1?t.projH:t.projH1;
+  $('projList').innerHTML=pr.map(p=>projCard(p,t)).join('');
   $('steps').innerHTML=t.steps.map(s=>`<li><b>${s[0]}</b><span>${s[1]}</span></li>`).join('');
   clearTimeout(timer);busy=false;msgs.textContent='';
   add(t.start[0],'a');add(t.start[1],'q');add(t.start[2],'a');
