@@ -1,10 +1,11 @@
 {
 const $=id=>document.getElementById(id);
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const T={
 ru:{name:'Мухамедали',nav1:'Что делаю',nav2:'Проекты',nav3:'Написать',
  h1:'Делаю сайты и ботов для бизнеса в Казахстане',
  lead:'Я fullstack-разработчик из Семея. Днём пишу системы для банков, а для малого бизнеса делаю то, что приносит заявки и экономит время.',
- cta:'Рассказать о задаче',meta:'В чате можно задать вопрос. Отвечу коротко, как в переписке.',where:'Семей, Казахстан · беру заказы',doLead:'Выберите услугу, и появится живой пример. Всё нажимается.',fHello:'Салем! Как вас зовут и чем помочь?',
+ night:'Семей засыпает. Ваш бот продолжает принимать заявки.',mf:'Сайт, который просто висит в интернете, ничего не даёт. Я делаю так, чтобы он приводил клиентов, отвечал им даже ночью и экономил ваше время.',cta:'Рассказать о задаче',meta:'В чате можно задать вопрос. Отвечу коротко, как в переписке.',where:'Семей, Казахстан · беру заказы',doLead:'Выберите услугу, и появится живой пример. Всё нажимается.',fHello:'Салем! Как вас зовут и чем помочь?',
  online:'обычно отвечаю в течение дня',typing:'печатает…',
  doH:'Что я делаю',expH:'Где я этому научился',big:'2,5+',
  cap:'года в B-APPS, на системах, через которые банки ежедневно проводят документы и процессы',
@@ -37,7 +38,7 @@ ru:{name:'Мухамедали',nav1:'Что делаю',nav2:'Проекты',n
 kk:{name:'Мұхамедали',nav1:'Не істеймін',nav2:'Жобалар',nav3:'Жазу',
  h1:'Қазақстандағы бизнеске сайттар мен боттар жасаймын',
  lead:'Мен Семейдегі fullstack-әзірлеушімін. Күндіз банктерге жүйелер жазамын, ал шағын бизнеске өтінім әкелетін және уақытты үнемдейтін шешімдер жасаймын.',
- cta:'Тапсырма туралы айту',meta:'Чатта сұрақ қоюға болады. Хат алмасқандай қысқа жауап беремін.',where:'Семей, Қазақстан · тапсырыс қабылдаймын',doLead:'Қызметті таңдаңыз, тірі мысал шығады. Бәрін басуға болады.',fHello:'Сәлем! Атыңыз кім және немен көмектесейін?',
+ night:'Семей ұйықтап жатыр. Ал сіздің ботыңыз өтінім қабылдауды жалғастырады.',mf:'Интернетте жай ғана тұрған сайт ештеңе бермейді. Мен оның клиент әкелуін, түнде де жауап беруін және уақытыңызды үнемдеуін қамтамасыз етемін.',cta:'Тапсырма туралы айту',meta:'Чатта сұрақ қоюға болады. Хат алмасқандай қысқа жауап беремін.',where:'Семей, Қазақстан · тапсырыс қабылдаймын',doLead:'Қызметті таңдаңыз, тірі мысал шығады. Бәрін басуға болады.',fHello:'Сәлем! Атыңыз кім және немен көмектесейін?',
  online:'әдетте бір күн ішінде жауап беремін',typing:'жазып жатыр…',
  doH:'Не істеймін',expH:'Мұны қайда үйрендім',big:'2,5+',
  cap:'жыл B-APPS-та, банктер күн сайын құжаттары мен процестерін жүргізетін жүйелерде',
@@ -70,7 +71,7 @@ kk:{name:'Мұхамедали',nav1:'Не істеймін',nav2:'Жобала�
 en:{name:'Mukhamedali',nav1:'What I do',nav2:'Projects',nav3:'Contact',
  h1:'I build websites and bots for businesses in Kazakhstan',
  lead:"I'm a fullstack developer from Semey. By day I build systems for banks. For small businesses I make things that bring in leads and save time.",
- cta:'Tell me about your task',meta:"Ask me something in the chat. I'll keep it short, like a real conversation.",where:'Semey, Kazakhstan · taking orders',doLead:'Pick a service to see a live example. Everything is clickable.',fHello:'Hi! What is your name and how can I help?',
+ night:'Semey falls asleep. Your bot keeps taking orders.',mf:'A website that just sits on the internet does nothing for you. I make sure it brings in clients, answers them even at night and saves your time.',cta:'Tell me about your task',meta:"Ask me something in the chat. I'll keep it short, like a real conversation.",where:'Semey, Kazakhstan · taking orders',doLead:'Pick a service to see a live example. Everything is clickable.',fHello:'Hi! What is your name and how can I help?',
  online:'usually replies within a day',typing:'typing…',
  doH:'What I do',expH:'Where I learned this',big:'2.5+',
  cap:'years at B-APPS, on systems banks use every day to run their documents and processes',
@@ -205,7 +206,7 @@ $('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)
   const st=$('stars');for(let i=0;i<70;i++)st.appendChild(el('circle',{cx:rnd()*1440,cy:260+rnd()*300,r:rnd()*1.6+.4,opacity:.4+rnd()*.6}));
   const city=$('city');let x=40;
   while(x<420){const w=18+rnd()*34,h=20+rnd()*60;city.appendChild(el('rect',{x,y:640-h,width:w,height:h+16}));
-    for(let wy=640-h+8;wy<630;wy+=12)for(let wx=x+5;wx<x+w-6;wx+=10)if(rnd()<.35)city.appendChild(el('rect',{x:wx,y:wy,width:4,height:5,fill:'var(--sun)',opacity:.85}));x+=w+4}
+    for(let wy=640-h+8;wy<630;wy+=12)for(let wx=x+5;wx<x+w-6;wx+=10)if(rnd()<.35)$('lights').appendChild(el('rect',{x:wx,y:wy,width:4,height:5}));x+=w+4}
   const br=$('bridge'),deck=662,pl=[470,970],top=355;
   const cy=(x0,y0,cx,cyy,x1,y1,t)=>[(1-t)**2*x0+2*(1-t)*t*cx+t*t*x1,(1-t)**2*y0+2*(1-t)*t*cyy+t*t*y1];
   const spans=[[0,520,235,640,pl[0],top],[pl[0],top,720,655,pl[1],top],[pl[1],top,1205,640,1440,520]];
@@ -218,8 +219,42 @@ $('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)
   const rd=$('reeds');for(let i=0;i<26;i++){const rx=20+i*22+rnd()*10,h=40+rnd()*50,bend=(rnd()-.3)*20;rd.appendChild(el('path',{d:`M${rx} ${805+rnd()*20} q${bend/2} ${-h/2} ${bend} ${-h}`,fill:'none'}))}
 }
 
+/* Сценарий прокрутки: закат над Иртышом, проявление текста по словам, плавное появление разделов */
+{
+  const root=document.documentElement,reduce=calm;
+  if(!reduce){root.classList.add('fx');
+    const mq=matchMedia('(min-width:861px) and (min-height:560px)');
+    const setPin=()=>root.classList.toggle('pinned',mq.matches);setPin();mq.addEventListener('change',setPin);
+    const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),mix=(a,b,t)=>'#'+hex(a).map((v,i)=>Math.round(v+(hex(b)[i]-v)*t).toString(16).padStart(2,'0')).join('');
+    const DAY={sky1:'#1a6e82',sky2:'#5fb0bd',sky3:'#ffd27a',hill1:'#3f8c95',hill2:'#21606c',land:'#0c3a45',wat1:'#2b7685',wat2:'#0d4553'};
+    const NIGHT={sky1:'#04141a',sky2:'#0a2a35',sky3:'#1d4a57',hill1:'#0e3540',hill2:'#0a2a33',land:'#051820',wat1:'#0a2c37',wat2:'#041319'};
+    const cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),sm=(p,a,b)=>{const t=cl((p-a)/(b-a));return t*t*(3-2*t)};
+    const hero=$('hero'),pin=$('pin'),grid=hero.querySelector('.hgrid');
+    const words=(box,p,a,b)=>{const ws=box.querySelectorAll('.w'),n=ws.length;ws.forEach((w,i)=>w.style.setProperty('--o',sm(p,a+(b-a)*i/n,a+(b-a)*(i+1.6)/n).toFixed(3)))};
+    let raf=0;
+    window.fxTick=()=>{raf=0;const vh=innerHeight;
+      const r=pin.getBoundingClientRect(),pinned=root.classList.contains('pinned');
+      const p=cl(pinned?-r.top/(r.height-vh):-r.top/Math.max(1,r.height-vh*.3));
+      const k=sm(p,0,pinned?.55:1);
+      for(const n in DAY)hero.style.setProperty('--'+n,mix(DAY[n],NIGHT[n],k));
+      $('sun').setAttribute('cy',560+k*190);$('glowC').style.opacity=1-k*.85;
+      $('stars').style.opacity=sm(p,.25,.6);$('moon').style.opacity=sm(p,.35,.65);
+      $('lights').style.opacity=sm(p,.12,.4);$('refl').style.opacity=1-sm(p,.1,.5);
+      if(pinned){const f=sm(p,.42,.6);grid.style.opacity=1-f;grid.style.transform=`translateY(${-f*60}px)`;grid.style.pointerEvents=f>.5?'none':'';words($('night'),p,.55,.95)}
+      else{grid.style.opacity='';grid.style.transform='';}
+      const m=$('mf').getBoundingClientRect();words($('mfText'),cl(-m.top/(m.height-vh)),.05,.85);
+    };
+    addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(fxTick)},{passive:true});
+    addEventListener('resize',()=>fxTick());
+    const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);
+      if(e.target.classList.contains('big'))count(e.target)}},{threshold:.15,rootMargin:'0px 0px -8% 0px'});
+    window.fxObserve=()=>{document.querySelectorAll('[data-rv],.exp li,.route,.route li,.projects .p').forEach((n,i)=>{if(!n.classList.contains('in')){n.style.setProperty('--i',[...n.parentNode.children].indexOf(n));io.observe(n)}})};
+    const count=el=>{const txt=el.textContent,num=parseFloat(txt.replace(',','.')),sep=txt.includes(',')?',':'.',t0=performance.now();
+      const step=now=>{const t=cl((now-t0)/1400),v=(num*(1-(1-t)**3)).toFixed(1).replace('.',sep);el.textContent=v+'+';if(t<1)requestAnimationFrame(step);else el.textContent=txt};requestAnimationFrame(step)};
+  }
+}
+
 const msgs=$('msgs'),chips=$('chips');
-const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 let L='ru',busy=false,timer=0;
 const add=(t,c)=>{const d=document.createElement('div');d.className='m '+c;d.textContent=t;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;return d};
 
@@ -230,6 +265,8 @@ function render(lang){
   for(const el of document.querySelectorAll('[data-i]'))if(t[el.dataset.i]!=null)el.textContent=t[el.dataset.i];
   for(const b of document.querySelectorAll('#lang button'))b.setAttribute('aria-pressed',b.dataset.l===L);
   tabs(t);demo();
+  const split=s=>s.split(' ').map(w=>`<span class="w">${esc(w)}</span>`).join(' ');
+  $('night').innerHTML=split(t.night);$('mfText').innerHTML=split(t.mf);if(window.fxTick)fxTick();
   $('expList').innerHTML=t.exp.map(e=>`<li><b>${e[0]}</b><span>${e[1]}</span></li>`).join('');
   const pr=projects();
   $('projH').textContent=pr.length>1?t.projH:t.projH1;
@@ -239,6 +276,7 @@ function render(lang){
   add(t.start[0],'a');add(t.start[1],'q');add(t.start[2],'a');
   chips.innerHTML=t.qa.map((x,i)=>`<button type="button" id="q${i}" data-i2="${i}">${x[0]}</button>`).join('');
   try{localStorage.setItem('lang',L)}catch(e){}
+  if(window.fxObserve)fxObserve();
 }
 
 chips.addEventListener('click',e=>{
@@ -279,4 +317,5 @@ form.addEventListener('submit',async e=>{
 
 let saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
 render(saved||'ru');
+if(window.fxObserve)fxObserve();if(window.fxTick)fxTick();
 }
